@@ -5,6 +5,7 @@ query. The database computes the answer. The query is checked first, and always 
 """
 import json
 import os
+import re
 import threading
 
 import duckdb
@@ -57,7 +58,9 @@ def check(sql):
         raise NotAllowed(f"This is not valid SQL: {str(e).splitlines()[0]}") from None
     if len(parts) != 1:
         raise NotAllowed("Only one query at a time is allowed.")
-    if parts[0].type != duckdb.StatementType.SELECT:
+    # Some DuckDB versions also count PRAGMA as SELECT, so the first word is checked too.
+    first = re.match(r"(?:\s|--[^\n]*\n|/\*.*?\*/|\()*(\w*)", sql, re.S).group(1).upper()
+    if parts[0].type != duckdb.StatementType.SELECT or first not in ("SELECT", "WITH", "FROM"):
         raise NotAllowed("Only reading is allowed, so the query must be a SELECT.")
     return parts[0].query.strip().rstrip(";")
 

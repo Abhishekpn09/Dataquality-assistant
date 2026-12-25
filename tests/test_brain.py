@@ -58,13 +58,17 @@ def test_asks_back(con):
 
 @pytest.mark.parametrize("sql", [
     "DROP TABLE data", "DELETE FROM data", "UPDATE data SET \"Revenue\"=0", "SELECT 1; DROP TABLE data", "INSERT INTO data SELECT * FROM data",
-    "COPY data TO '/tmp/stolen.csv'", "ATTACH '/tmp/x.db'", "INSTALL httpfs", "SET enable_external_access=true", "CREATE TABLE a AS SELECT 1", "PRAGMA database_list",
+    "COPY data TO '/tmp/stolen.csv'", "ATTACH '/tmp/x.db'", "INSTALL httpfs", "SET enable_external_access=true", "CREATE TABLE a AS SELECT 1", "PRAGMA database_list", "/* x */ PRAGMA show_tables",
     "SELECT * FROM read_csv('/etc/passwd')", "SELECT * FROM '/etc/passwd'", "SELECT * FROM read_text('/etc/passwd')", "SELECT * FROM glob('/*')",
     "SELECT * FROM read_csv('https://example.com/x.csv')", "WITH a AS (DELETE FROM data RETURNING *) SELECT * FROM a", ""])
 def test_dangerous_queries_do_nothing(con, sql):
     with pytest.raises((brain.NotAllowed, duckdb.Error)):
         brain.run(con, sql)
     assert con.execute("SELECT count(*), sum(\"Revenue\") FROM data").fetchone() == (4, 36)
+
+
+def test_comments_and_with_are_fine(con):
+    assert brain.run(con, "-- total\n/* a */ WITH a AS (SELECT 1 AS x) SELECT x FROM a;").iat[0, 0] == 1
 
 
 def test_endless_query_is_stopped(con):

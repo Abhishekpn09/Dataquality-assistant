@@ -148,7 +148,7 @@ report.py           the HTML report
 make_example.py     creates the invented bike shop data
 evaluate.py         measures the cleaning
 evaluate_chat.py    measures the language model
-tests/              50 automatic tests
+tests/              52 automatic tests
 example/            the messy example and its correct version
 ```
 
