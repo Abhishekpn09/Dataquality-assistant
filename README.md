@@ -83,6 +83,8 @@ The answer sentence is written by code from the result, not by the model. The mo
 | Correct cells damaged | 0 | 0 |
 | Orders lost | 0 | 0 |
 
+Measured with pandas 3.1. Older versions differ by a few cells.
+
 150,342 cells were correct from the start, and none was changed to a wrong value. 5 typing mistakes were not found at all.
 
 **Read this carefully:** the mistakes in these files were invented for this project, and the rules were written with the same kinds of mistakes in mind. Real files have problems nobody planned for, so the result there will be worse.
