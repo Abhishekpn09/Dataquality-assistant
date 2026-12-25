@@ -15,7 +15,8 @@ import pandas as pd
 
 import brain
 import dashboard as dash
-from clean import clean, find_issues, read_file
+from clean import clean, find_issues
+from reader import read_file
 
 HERE = Path(__file__).parent
 ASK = [

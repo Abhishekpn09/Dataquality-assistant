@@ -1,6 +1,6 @@
 # Data Quality Assistant
 
-Upload a messy CSV or Excel file. The assistant finds the mistakes, asks when it isn't sure, builds a dashboard, answers questions in plain words and writes a report.
+Upload a messy table: CSV, Excel, JSON, a database, a PDF or even a photo. The assistant finds the mistakes, asks when it isn't sure, builds a dashboard, answers questions in plain words and writes a report.
 
 It runs on your own computer. Your data is not sent to the internet.
 
@@ -27,12 +27,37 @@ The tool does the repetitive part. A person decides what a value means, why some
 
 | Step | What happens | File |
 |---|---|---|
+| 0. Open | Finds the tables in many kinds of files | `reader.py` |
 | 1. Check | Finds problems, splits them into safe fixes and questions | `clean.py` |
 | 2. Dashboard | Chooses charts from the column types, calculates with SQL | `dashboard.py` |
 | 3. Ask | A local language model turns a question into one SQL query | `brain.py` |
 | 4. Report | One HTML file with conclusion, charts, changes and limits | `report.py` |
 
-`app.py` puts the four steps on the screen.
+`app.py` puts the steps on the screen.
+
+### Which files can it open?
+
+| File | What happens |
+|---|---|
+| CSV, TXT, TSV | Finds the separator and the letter encoding by itself |
+| Excel (`xlsx`, `xls`), OpenDocument | You choose the sheet. Sheets with the same columns can be stacked |
+| JSON, JSON lines | Finds the lists inside, nested values become columns |
+| SQLite, Parquet | You choose the table |
+| PDF | Reads tables, also over several pages |
+| Pictures and scanned PDFs | Reads the text on your computer and marks cells that were hard to read |
+
+It also deals with tables that don't start in the first row:
+
+- A title above the header is left out, and the app says so.
+- Two header lines are joined into one.
+- A file without a header gets the names `column 1`, `column 2` and so on.
+- Columns such as `Jan`, `Feb`, `Mar` can become rows, so the dashboard can show a development.
+
+![One column per month](images/months.png)
+
+**Pictures:** in four test files (a photo, a scan and two screenshots) 2 of 440 cells had a wrong digit. The app marked one of them, but not the other. So always compare the table with the original.
+
+![Picture](images/picture.png)
 
 ### 1. Check the data
 
@@ -48,7 +73,9 @@ The tool does the repetitive part. A person decides what a value means, why some
 | `Hambrug` next to `Hamburg` | Question, because it could be a different place |
 | Identical rows | Safe fix only when a unique number such as an order ID repeats too |
 | Euro and dollar in one column | Question, never added together silently |
-| Missing, unusual, negative or future values | Shown, never changed |
+| A `Total` line at the end | Removed after the sum was checked, otherwise a question. It would double every total |
+| Remarks below the table | Safe fix |
+| Missing, unusual, negative or future values, an end before its start | Shown, never changed |
 
 After the decision, every change is listed:
 
@@ -69,7 +96,11 @@ The query is checked before it runs:
 
 The answer sentence is written by code from the result, not by the model. The model can still misunderstand a question, so the app shows how it understood it and the full query.
 
-### 3. Report
+### 3. Long texts, such as reviews
+
+The dashboard counts the most common words. If a language model is installed, it can also give each text a mood and a topic. The new columns say `(AI)`, because they are an estimate. The app shows ten examples to check. This part was only tested with prepared answers so far.
+
+### 4. Report
 
 ![Report](images/report.png)
 
@@ -112,7 +143,13 @@ streamlit run app.py
 
 The browser opens the app. Click "Try the messy example" to start.
 
-Only the **Ask** page needs a language model. Install [Ollama](https://ollama.com), then:
+To read pictures and scanned PDFs, install one more list:
+
+```bash
+pip install -r requirements-pictures.txt
+```
+
+Only the **Ask** page and the mood of texts need a language model. Install [Ollama](https://ollama.com), then:
 
 ```bash
 ollama pull qwen2.5:3b
@@ -137,20 +174,25 @@ python evaluate.py
 - It doesn't know your business. A value can look normal and still be wrong.
 - Typing mistakes are only found when the right word appears much more often.
 - Small language models make mistakes. Check the query before you use an answer.
-- Files with several tables on one sheet or merged cells must be prepared first.
+- Two tables side by side on one sheet must be separated first.
+- Photos only work when the table is straight and easy to read. Handwriting was not tested.
+- About 100,000 rows take around 10 seconds. Files over 200 MB can't be uploaded.
+- No tool works for every file. Compare one number, such as the total, with the original.
 
 ## Files
 
 ```
 app.py              the screens
+reader.py           opens the files and finds the tables
 clean.py            finds problems and applies the decisions
 dashboard.py        chooses and calculates the charts
 brain.py            question to SQL, with safety checks
+texts.py            mood and topic of long texts
 report.py           the HTML report
 make_example.py     creates the invented bike shop data
 evaluate.py         measures the cleaning
 evaluate_chat.py    measures the language model
-tests/              52 automatic tests
+tests/              110 automatic tests
 example/            the messy example and its correct version
 ```
 

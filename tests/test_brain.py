@@ -11,7 +11,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 import brain
 import dashboard as dash
-from clean import Result, clean, find_issues, read_file
+from clean import Result, clean, find_issues
+from reader import read_file
 from report import build
 
 T = pd.DataFrame({"City": ["Köln", "Berlin", "Köln", None], "Revenue": [10.0, 20.0, 5.0, 1.0],

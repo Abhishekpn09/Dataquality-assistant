@@ -43,7 +43,7 @@ def describe(table):
             lines.append(f"{q(c)} TIMESTAMP, from {v.min():%Y-%m-%d} to {v.max():%Y-%m-%d}")
         elif pd.api.types.is_numeric_dtype(table[c]):
             lines.append(f"{q(c)} DOUBLE, from {v.min():.6g} to {v.max():.6g}" if len(v) else f"{q(c)} DOUBLE, empty")
-        elif c in kinds["groups"]:
+        elif c in kinds["groups"] + kinds["steps"]:
             lines.append(f"{q(c)} VARCHAR, values: " + ", ".join(json.dumps(str(x)[:40], ensure_ascii=False) for x in v.value_counts().index[:15]))
         else:
             lines.append(f"{q(c)} VARCHAR, {v.nunique()} different values, for example " + ", ".join(json.dumps(str(x)[:40], ensure_ascii=False) for x in v.unique()[:2]))

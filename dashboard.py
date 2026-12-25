@@ -6,13 +6,20 @@ import duckdb
 import pandas as pd
 import plotly.graph_objects as go
 
-from clean import _is_id_name
+from clean import _NUMBER, _bare, _is_id_name
 
 BLUE, INK, SOFT, GRID = "#257de0", "#191919", "#666666", "#e7e7e7"
 SERIES = ["#257de0", "#f47230", "#00b894", "#f2a600"]             # fixed order, at most four lines in one chart
 AVERAGE = re.compile(r"price|preis|rate|quote|score|percent|prozent|%|age$|alter|temp|avg|average|durchschnitt|bewertung|rating|delay|"
                      r"versp|duration|dauer|lat|lon|discount|rabatt|year|jahr", re.I)
 MONEY = re.compile(r"revenue|umsatz|sales|amount|betrag|total|summe|turnover|erl[oö]s|profit|gewinn|cost|kosten", re.I)
+
+
+STEPS = re.compile(r"\d\d (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)|(\d{4} )?Q[1-4]|(19|20)\d\d")      # text that has a natural order
+STOP = ("the and for with this that was were are not but you your have has had from they them their there what when will would very just also our out all can its "
+        "about more than then been too one get got after which other some because only into over again could did does "
+        "der die das und ist ich nicht mit ein eine einen einem einer war auf für den dem des von sehr aber auch sie wir ihr mir mich man wie zum zur bei nach "
+        "noch nur wird sind hat habe haben hatte wurde werden dass aus als oder wenn kann schon mehr alles immer uns unser war es im in zu").split()
 
 
 def q(name):
@@ -41,7 +48,7 @@ def connect(table):
 
 def columns(table):
     """What is each column good for?"""
-    out = dict(numbers=[], dates=[], groups=[], other=[])
+    out = dict(numbers=[], dates=[], steps=[], groups=[], texts=[], other=[])
     for c in table:
         v = table[c].dropna()
         if v.empty:
@@ -50,6 +57,12 @@ def columns(table):
             out["dates"].append(c)
         elif pd.api.types.is_numeric_dtype(table[c]):
             out["other" if _is_id_name(c) else "numbers"].append(c)
+        elif v.nunique() >= 2 and v.map(lambda x: bool(STEPS.fullmatch(str(x)))).all():
+            out["steps"].append(c)
+        elif len(v) >= 10 and v.map(lambda x: str(x).count(" ")).mean() >= 3 and v.nunique() > 0.5 * len(v):
+            out["texts"].append(c)
+        elif v.map(lambda x: bool(_NUMBER.match(_bare(str(x))[0])) and not str(x).isalnum()).mean() > 0.5:
+            out["other"].append(c)                                       # amounts that stayed text are no categories
         elif 2 <= v.nunique() <= 60 and v.nunique() <= 0.5 * len(v):
             out["groups"].append(c)
         else:
@@ -67,13 +80,22 @@ def _value(measure, way):
 
 
 def _label(measure, way):
-    return "Number of rows" if not measure else f"{'Average' if way == 'avg' else 'Total'} {measure}"
+    if not measure:
+        return "Number of rows"
+    return measure if way == "sum" and re.match(r"total|sum", measure, re.I) else f"{'Average' if way == 'avg' else 'Total'} {measure}"
 
 
-def _step(con, day):
-    lo, hi = con.execute(f"SELECT min({q(day)}), max({q(day)}) FROM data").fetchone()
+def _span(con, day):
+    """Step for the time axis and the usual range. One date such as 2062 would squeeze everything else into one point."""
+    lo, hi, a, b, n = con.execute(f"SELECT min({q(day)}), max({q(day)}), quantile_disc({q(day)}, 0.02), quantile_disc({q(day)}, 0.98), count({q(day)}) FROM data").fetchone()
+    limits = None
+    if n >= 50 and b > a:
+        first, last = a - 1.0 * (b - a), b + 1.0 * (b - a)
+        if lo < first or hi > last:
+            limits = (first.date(), last.date())
+            lo, hi = max(lo, a), min(hi, b)
     days = (hi - lo).days if lo else 0
-    return "day" if days <= 45 else "week" if days <= 200 else "month" if days <= 366 * 6 else "year"
+    return ("day" if days <= 45 else "week" if days <= 200 else "month" if days <= 366 * 6 else "year"), limits
 
 
 def make(con, table, measure=None, way="sum", where=""):
@@ -84,21 +106,35 @@ def make(con, table, measure=None, way="sum", where=""):
     heads = [("Rows", con.execute(f"SELECT count(*) FROM data{w}").fetchone()[0])]
     if measure:
         total, mean, mid = con.execute(f"SELECT sum({q(measure)}), avg({q(measure)}), median({q(measure)}) FROM data{w}").fetchone()
-        heads += ([(f"Total {measure}", total)] if way == "sum" else []) + [(f"Average {measure}", mean), (f"Middle value of {measure}", mid)]
+        heads += ([(_label(measure, "sum"), total)] if way == "sum" else []) + [(f"Average {measure}", mean), (f"Middle value of {measure}", mid)]
     charts = []
     if kinds["dates"]:
         d = kinds["dates"][0]
-        step = _step(con, d)
-        more = f"{w}{' AND' if w else ' WHERE'} {q(d)} IS NOT NULL"
+        step, limits = _span(con, d)
+        more = f"{w}{' AND' if w else ' WHERE'} {q(d)} IS NOT NULL" + (f" AND {q(d)} BETWEEN '{limits[0]}' AND '{limits[1]}'" if limits else "")
         charts.append(Chart(f"{name} per {step}", "line",
                             f"SELECT date_trunc('{step}', {q(d)}) AS {step}, {val} AS value\nFROM data{more}\nGROUP BY 1 ORDER BY 1", step, "value"))
         end = con.execute(f"SELECT max({q(d)}), last_day(max({q(d)})) FROM data{w}").fetchone()
-        if step == "month" and end[0] and end[0].date() < end[1]:
+        if limits:
+            far = con.execute(f"SELECT count(*) FROM data{w}{' AND' if w else ' WHERE'} {q(d)} NOT BETWEEN '{limits[0]}' AND '{limits[1]}'").fetchone()[0]
+            if far:
+                charts[-1].note = f"{far} row{'s' * (far > 1)} with a date far away from all others {'are' if far > 1 else 'is'} not in this chart."
+        elif step == "month" and end[0] and end[0].date() < end[1]:
             charts[-1].note = f"The last month ends on {end[0]:%d %B}, so it is not complete."
-    for g in kinds["groups"][:3]:
+    elif kinds["steps"]:
+        s = kinds["steps"][0]
+        charts.append(Chart(f"{name} by {s}", "line", f"SELECT {q(s)}, {val} AS value\nFROM data{w}{' AND' if w else ' WHERE'} {q(s)} IS NOT NULL\n"
+                            f"GROUP BY 1 ORDER BY 1", s, "value"))
+    for g in (kinds["groups"] + (kinds["steps"] if kinds["dates"] else kinds["steps"][1:]))[:4]:
         charts.append(Chart(f"{name} by {g}", "bar",
                             f"SELECT coalesce({q(g)}, '(empty)') AS {q(g)}, {val} AS value\nFROM data{w}\nGROUP BY 1 ORDER BY value DESC NULLS LAST\nLIMIT 12",
                             g, "value", "Only the 12 largest are shown." if table[g].nunique() > 12 else ""))
+    for c in kinds["texts"][:2]:
+        stop = ", ".join(f"'{x}'" for x in STOP)
+        charts.append(Chart(f"Most common words in {c}", "bar",
+                            f"SELECT word, count(*) AS value\nFROM (SELECT DISTINCT rowid, unnest(string_split_regex(lower({q(c)}), '[^\\p{{L}}]+')) AS word\n"
+                            f"      FROM data{w})\nWHERE length(word) > 2 AND word NOT IN ({stop})\nGROUP BY 1 ORDER BY value DESC, word\nLIMIT 12",
+                            "word", "value", "Number of rows with this word. A word alone doesn't tell whether the text is positive or negative."))
     if measure:
         charts.append(Chart(f"How {measure} is spread", "histogram", f"SELECT {q(measure)} AS value\nFROM data{w}{' AND' if w else ' WHERE'} {q(measure)} IS NOT NULL", "value"))
     return heads, charts
@@ -130,6 +166,8 @@ def figure(chart, rows):
                           hovertemplate="%{x}<br><b>%{y:,.2f}</b><extra>" + (c if len(cols) > 1 else "") + "</extra>")
         f.update_layout(showlegend=len(cols) > 1)
         f.update_yaxes(rangemode="tozero")
+        if not pd.api.types.is_datetime64_any_dtype(rows[chart.x]) and not pd.api.types.is_numeric_dtype(rows[chart.x]):
+            f.update_xaxes(type="category")
     elif chart.kind == "bar":
         r = rows.iloc[::-1]
         f.add_bar(x=r[chart.y], y=r[chart.x].astype(str), orientation="h", marker=dict(color=BLUE, cornerradius=4), width=0.62,

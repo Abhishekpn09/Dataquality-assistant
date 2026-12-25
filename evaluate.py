@@ -9,7 +9,8 @@ from pathlib import Path
 
 import pandas as pd
 
-from clean import clean, find_issues, read_file
+from clean import clean, find_issues
+from reader import read_file
 from make_example import make
 
 COLUMNS = {"Order ID": "order_id", "Date": "date", "City": "city", "Product": "product", "Quantity": "quantity", "Revenue": "revenue", "Channel": "channel"}

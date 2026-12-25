@@ -13,7 +13,7 @@ table{border-collapse:collapse;width:100%;font-size:16px}td,th{text-align:left;p
 @media print{details{display:none}h3{break-after:avoid}}"""
 
 
-def build(name, own, heads, charts, result, issues, choices, raw_rows, gap=""):
+def build(name, own, heads, charts, result, issues, choices, raw_rows, gap="", read=()):
     """own: dict(finding, reason, advice) written by the person. charts: list of (Chart, rows)."""
     titles = (("finding", "What I found"), ("reason", "Why it happens"), ("advice", "What I recommend"))
     written = "".join(f"<h3>{t}</h3><div class=own>{e(own[k].strip())}</div>" for k, t in titles if own.get(k, "").strip())
@@ -36,6 +36,8 @@ def build(name, own, heads, charts, result, issues, choices, raw_rows, gap=""):
                     for i in issues if not i.sure)
     look = "".join(f"<tr><td>{e(n['column'])}</td><td>{e(n['kind'])}</td><td>{e(n['text'])} Rows in the file: {', '.join(map(str, n['rows']))}"
                    f"{' …' if n['count'] > len(n['rows']) else ''}</td></tr>" for n in result.notes)
+    infos = "".join(f"<li>{e(x)}</li>" for x in [*read, *result.infos])
+    infos = f"<h3>Good to know</h3><ul>{infos}</ul>" if infos else ""
     return f"""<!DOCTYPE html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
 <title>Report: {e(name)}</title><style>{STYLE}</style></head><body>
 <h1>Report: {e(name)}</h1><p class=soft>{date.today():%d %B %Y} · {len(result.table):,} rows after cleaning, {raw_rows:,} in the file</p>
@@ -44,5 +46,6 @@ def build(name, own, heads, charts, result, issues, choices, raw_rows, gap=""):
 <h2>Charts</h2>{''.join(parts)}
 <h2>What was changed in the data</h2><table><tr><th>Change</th><th>Cells or rows</th></tr>{rules}</table>
 {f'<h3>Decisions made by a person</h3><table><tr><th>Column</th><th>Question</th><th>Decision</th></tr>{asked}</table>' if asked else ''}
+{infos}
 <h2>What this data can't tell you</h2>{f'<table><tr><th>Column</th><th>Point</th><th>Detail</th></tr>{look}</table>' if look else '<p>No missing or unusual values were found.</p>'}
 </body></html>"""

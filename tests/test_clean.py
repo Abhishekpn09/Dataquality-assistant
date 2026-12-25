@@ -6,7 +6,8 @@ import pandas as pd
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from clean import clean, find_issues, read_file
+from clean import clean, find_issues
+from reader import read_file
 
 
 def table(name, values, other=None):
