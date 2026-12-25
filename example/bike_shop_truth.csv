@@ -1,0 +1,1201 @@
+order_id,date,city,product,quantity,revenue,channel
+A10001,2026-01-01,Hamburg,Bike Lock,1,34.95,Online
+A10002,2026-01-01,Berlin,Kids Bike,1,279.5,Online
+A10003,2026-01-03,Leipzig,Helmet,1,59.9,Online
+A10004,2026-01-05,Köln,Repair,1,76.5,Online
+A10005,2026-01-05,Köln,Bike Lock,1,34.95,Online
+A10006,2026-01-06,Hamburg,Kids Bike,1,279.5,Store
+A10007,2026-01-07,Berlin,Helmet,1,59.9,Online
+A10008,2026-01-07,Berlin,Helmet,2,119.8,Online
+A10009,2026-01-08,Berlin,City Bike,1,584.1,Store
+A10010,2026-01-08,Köln,Repair,2,153.0,Online
+A10011,2026-01-08,München,City Bike,1,584.1,Store
+A10012,2026-01-09,Köln,E-Bike,1,2399.0,Online
+A10013,2026-01-09,Leipzig,Repair,1,85.0,Online
+A10014,2026-01-09,München,Repair,2,170.0,Online
+A10015,2026-01-09,Berlin,City Bike,3,1947.0,Store
+A10016,2026-01-10,Köln,Bike Lock,1,34.95,Store
+A10017,2026-01-10,Hamburg,City Bike,1,649.0,Online
+A10018,2026-01-11,München,E-Bike,1,2399.0,Online
+A10019,2026-01-11,Hamburg,City Bike,2,1168.2,Online
+A10020,2026-01-11,Köln,Helmet,1,59.9,Online
+A10021,2026-01-11,München,Bike Lock,1,31.46,Online
+A10022,2026-01-12,München,Bike Lock,1,34.95,Store
+A10023,2026-01-12,Leipzig,Helmet,1,59.9,Online
+A10024,2026-01-12,Berlin,City Bike,1,584.1,Store
+A10025,2026-01-12,Berlin,Helmet,1,59.9,Online
+A10026,2026-01-12,Berlin,E-Bike,3,7197.0,Store
+A10027,2026-01-13,München,Helmet,1,59.9,Store
+A10028,2026-01-13,München,Helmet,1,59.9,Store
+A10029,2026-01-14,Köln,City Bike,1,584.1,Online
+A10030,2026-01-14,Berlin,E-Bike,1,2399.0,Online
+A10031,2026-01-14,Hamburg,Repair,1,85.0,Store
+A10032,2026-01-15,München,Bike Lock,1,34.95,Store
+A10033,2026-01-15,Köln,E-Bike,1,2399.0,Store
+A10034,2026-01-15,München,Bike Lock,1,34.95,Online
+A10035,2026-01-16,Berlin,City Bike,1,649.0,Online
+A10036,2026-01-16,München,Kids Bike,3,838.5,Online
+A10037,2026-01-17,Köln,Repair,1,85.0,Store
+A10038,2026-01-17,Berlin,Repair,2,170.0,Online
+A10039,2026-01-17,Leipzig,City Bike,1,649.0,Online
+A10040,2026-01-18,München,E-Bike,1,2399.0,Store
+A10041,2026-01-18,Hamburg,Helmet,1,59.9,Online
+A10042,2026-01-18,Berlin,Helmet,2,119.8,Online
+A10043,2026-01-19,München,Kids Bike,1,251.55,Store
+A10044,2026-01-19,Berlin,Repair,1,85.0,Store
+A10045,2026-01-19,Hamburg,Helmet,1,59.9,Online
+A10046,2026-01-19,München,Repair,1,76.5,Online
+A10047,2026-01-20,Hamburg,Helmet,1,59.9,Online
+A10048,2026-01-20,Berlin,Repair,1,76.5,Store
+A10049,2026-01-21,Hamburg,Bike Lock,2,62.91,Store
+A10050,2026-01-21,Berlin,Helmet,2,119.8,Store
+A10051,2026-01-21,Köln,Helmet,1,53.91,Store
+A10052,2026-01-21,München,Bike Lock,1,34.95,Store
+A10053,2026-01-22,München,Bike Lock,3,94.37,Online
+A10054,2026-01-22,Berlin,Repair,3,255.0,Online
+A10055,2026-01-22,München,Repair,1,76.5,Store
+A10056,2026-01-23,Köln,Bike Lock,1,34.95,Online
+A10057,2026-01-24,Hamburg,Repair,1,85.0,Online
+A10058,2026-01-24,Köln,Kids Bike,1,279.5,Online
+A10059,2026-01-24,Köln,Helmet,2,119.8,Store
+A10060,2026-01-25,Berlin,Bike Lock,2,69.9,Store
+A10061,2026-01-25,Berlin,Bike Lock,2,62.91,Store
+A10062,2026-01-25,München,City Bike,1,649.0,Online
+A10063,2026-01-25,Hamburg,Helmet,1,59.9,Online
+A10064,2026-01-25,Hamburg,Repair,1,85.0,Store
+A10065,2026-01-25,München,City Bike,1,649.0,Store
+A10066,2026-01-26,München,Kids Bike,1,279.5,Store
+A10067,2026-01-26,Hamburg,City Bike,1,649.0,Online
+A10068,2026-01-26,München,E-Bike,2,4318.2,Online
+A10069,2026-01-27,Hamburg,Repair,1,85.0,Store
+A10070,2026-01-27,Berlin,E-Bike,1,2399.0,Store
+A10071,2026-01-27,München,Bike Lock,2,69.9,Store
+A10072,2026-01-27,Berlin,E-Bike,1,2159.1,Store
+A10073,2026-01-28,Berlin,Bike Lock,2,69.9,Store
+A10074,2026-01-28,Hamburg,Bike Lock,1,34.95,Store
+A10075,2026-01-28,München,Repair,1,85.0,Online
+A10076,2026-01-28,Hamburg,E-Bike,1,2159.1,Online
+A10077,2026-01-28,Hamburg,Helmet,1,53.91,Store
+A10078,2026-01-28,Berlin,Bike Lock,1,31.46,Online
+A10079,2026-01-28,München,Helmet,2,119.8,Store
+A10080,2026-01-29,München,Bike Lock,1,34.95,Online
+A10081,2026-01-29,München,E-Bike,1,2399.0,Online
+A10082,2026-01-30,Köln,Helmet,1,59.9,Online
+A10083,2026-01-30,Hamburg,Bike Lock,3,94.37,Online
+A10084,2026-01-30,Hamburg,Helmet,2,119.8,Store
+A10085,2026-01-30,Köln,E-Bike,1,2399.0,Online
+A10086,2026-01-30,Köln,E-Bike,1,2399.0,Online
+A10087,2026-01-31,Leipzig,E-Bike,1,2399.0,Store
+A10088,2026-01-31,Berlin,Repair,1,85.0,Store
+A10089,2026-02-01,Hamburg,Bike Lock,1,34.95,Online
+A10090,2026-02-01,Köln,Repair,1,85.0,Online
+A10091,2026-02-01,Köln,Helmet,1,53.91,Online
+A10092,2026-02-02,Köln,Repair,1,85.0,Store
+A10093,2026-02-02,Berlin,Bike Lock,1,34.95,Store
+A10094,2026-02-02,Hamburg,E-Bike,1,2399.0,Store
+A10095,2026-02-03,München,Bike Lock,1,31.46,Online
+A10096,2026-02-03,Berlin,Bike Lock,3,104.85,Online
+A10097,2026-02-03,Berlin,Bike Lock,2,69.9,Online
+A10098,2026-02-03,München,Repair,1,85.0,Online
+A10099,2026-02-04,Berlin,E-Bike,2,4798.0,Store
+A10100,2026-02-05,Berlin,Kids Bike,1,279.5,Online
+A10101,2026-02-05,Hamburg,City Bike,1,584.1,Online
+A10102,2026-02-05,Hamburg,Repair,1,76.5,Store
+A10103,2026-02-05,München,Kids Bike,1,279.5,Store
+A10104,2026-02-05,Berlin,City Bike,1,649.0,Store
+A10105,2026-02-05,Berlin,E-Bike,1,2399.0,Store
+A10106,2026-02-06,Berlin,Bike Lock,1,31.46,Store
+A10107,2026-02-06,München,Helmet,1,59.9,Online
+A10108,2026-02-06,Berlin,Repair,3,255.0,Online
+A10109,2026-02-07,München,Bike Lock,3,94.37,Store
+A10110,2026-02-07,München,Helmet,1,59.9,Online
+A10111,2026-02-07,Hamburg,Repair,1,85.0,Online
+A10112,2026-02-07,München,Helmet,1,53.91,Online
+A10113,2026-02-08,Berlin,City Bike,2,1298.0,Store
+A10114,2026-02-08,München,Bike Lock,1,34.95,Online
+A10115,2026-02-08,Hamburg,Helmet,1,53.91,Store
+A10116,2026-02-08,Hamburg,Repair,2,170.0,Online
+A10117,2026-02-08,Berlin,City Bike,1,584.1,Store
+A10118,2026-02-08,Köln,Helmet,1,59.9,Online
+A10119,2026-02-09,Köln,Kids Bike,1,279.5,Store
+A10120,2026-02-09,München,City Bike,1,649.0,Online
+A10121,2026-02-10,München,E-Bike,1,2399.0,Store
+A10122,2026-02-12,Hamburg,Bike Lock,1,34.95,Online
+A10123,2026-02-12,Köln,Helmet,2,119.8,Store
+A10124,2026-02-12,München,Helmet,1,59.9,Store
+A10125,2026-02-13,Hamburg,Bike Lock,1,34.95,Store
+A10126,2026-02-13,Berlin,City Bike,2,1298.0,Online
+A10127,2026-02-13,Hamburg,Bike Lock,2,69.9,Online
+A10128,2026-02-13,Hamburg,Helmet,1,59.9,Online
+A10129,2026-02-14,Berlin,Helmet,1,59.9,Online
+A10130,2026-02-14,Leipzig,City Bike,1,584.1,Store
+A10131,2026-02-14,München,Repair,1,85.0,Online
+A10132,2026-02-14,Berlin,Kids Bike,2,559.0,Online
+A10133,2026-02-15,Köln,Helmet,2,119.8,Store
+A10134,2026-02-16,München,Kids Bike,3,838.5,Online
+A10135,2026-02-16,Hamburg,Repair,1,76.5,Online
+A10136,2026-02-16,Berlin,Bike Lock,1,34.95,Store
+A10137,2026-02-16,Berlin,City Bike,2,1168.2,Store
+A10138,2026-02-17,Köln,Kids Bike,1,279.5,Online
+A10139,2026-02-17,Hamburg,E-Bike,2,4798.0,Online
+A10140,2026-02-17,Hamburg,Repair,1,85.0,Store
+A10141,2026-02-18,Hamburg,Bike Lock,1,31.46,Store
+A10142,2026-02-18,Hamburg,City Bike,1,649.0,Store
+A10143,2026-02-18,Leipzig,Repair,1,76.5,Online
+A10144,2026-02-19,Berlin,Repair,1,85.0,Store
+A10145,2026-02-19,München,Helmet,1,53.91,Store
+A10146,2026-02-19,München,Helmet,1,59.9,Store
+A10147,2026-02-19,Leipzig,Repair,1,85.0,Store
+A10148,2026-02-19,Berlin,Bike Lock,1,34.95,Online
+A10149,2026-02-20,Leipzig,Helmet,1,59.9,Online
+A10150,2026-02-20,Hamburg,City Bike,1,584.1,Store
+A10151,2026-02-20,München,Bike Lock,1,34.95,Store
+A10152,2026-02-21,München,E-Bike,1,2399.0,Online
+A10153,2026-02-21,Köln,City Bike,1,649.0,Store
+A10154,2026-02-21,Hamburg,Helmet,1,53.91,Online
+A10155,2026-02-21,Berlin,Helmet,1,59.9,Online
+A10156,2026-02-21,Berlin,Kids Bike,1,279.5,Online
+A10157,2026-02-22,Hamburg,Repair,1,76.5,Online
+A10158,2026-02-22,München,Kids Bike,1,279.5,Store
+A10159,2026-02-22,München,E-Bike,1,2399.0,Store
+A10160,2026-02-22,Berlin,City Bike,2,1168.2,Store
+A10161,2026-02-23,Leipzig,Helmet,2,119.8,Online
+A10162,2026-02-23,München,Repair,1,85.0,Store
+A10163,2026-02-23,Köln,Repair,1,76.5,Online
+A10164,2026-02-23,Köln,E-Bike,1,2159.1,Online
+A10165,2026-02-24,Berlin,Repair,2,153.0,Store
+A10166,2026-02-24,Hamburg,E-Bike,2,4318.2,Store
+A10167,2026-02-24,Hamburg,Bike Lock,1,34.95,Online
+A10168,2026-02-24,Köln,Helmet,2,119.8,Store
+A10169,2026-02-24,Köln,Bike Lock,1,34.95,Store
+A10170,2026-02-24,Köln,Bike Lock,1,31.46,Store
+A10171,2026-02-25,Köln,Helmet,1,59.9,Online
+A10172,2026-02-25,Leipzig,Helmet,1,59.9,Store
+A10173,2026-02-26,Hamburg,Helmet,1,59.9,Store
+A10174,2026-02-26,Leipzig,City Bike,1,649.0,Store
+A10175,2026-02-26,Leipzig,Repair,3,255.0,Online
+A10176,2026-02-26,München,Bike Lock,2,62.91,Online
+A10177,2026-02-28,Berlin,Bike Lock,2,69.9,Store
+A10178,2026-02-28,Berlin,Helmet,1,53.91,Online
+A10179,2026-02-28,Leipzig,Bike Lock,1,34.95,Store
+A10180,2026-02-28,Köln,Bike Lock,1,34.95,Online
+A10181,2026-03-01,Hamburg,Repair,2,170.0,Store
+A10182,2026-03-01,München,E-Bike,1,2399.0,Online
+A10183,2026-03-01,Leipzig,Repair,2,170.0,Online
+A10184,2026-03-02,Hamburg,Repair,1,85.0,Store
+A10185,2026-03-02,Berlin,City Bike,1,649.0,Store
+A10186,2026-03-02,Berlin,Bike Lock,1,31.46,Online
+A10187,2026-03-03,Köln,Bike Lock,2,62.91,Online
+A10188,2026-03-03,München,City Bike,1,649.0,Store
+A10189,2026-03-04,Hamburg,Bike Lock,2,69.9,Store
+A10190,2026-03-04,Berlin,Helmet,1,59.9,Store
+A10191,2026-03-04,München,City Bike,1,649.0,Online
+A10192,2026-03-06,Berlin,Helmet,1,59.9,Store
+A10193,2026-03-06,Berlin,City Bike,2,1298.0,Store
+A10194,2026-03-06,Berlin,Bike Lock,1,34.95,Online
+A10195,2026-03-06,Berlin,Helmet,1,53.91,Online
+A10196,2026-03-06,München,Repair,1,85.0,Online
+A10197,2026-03-07,Leipzig,Kids Bike,1,279.5,Online
+A10198,2026-03-07,München,Bike Lock,2,69.9,Online
+A10199,2026-03-07,Köln,Helmet,1,53.91,Online
+A10200,2026-03-07,Hamburg,Bike Lock,1,34.95,Online
+A10201,2026-03-07,München,Helmet,1,59.9,Online
+A10202,2026-03-07,Leipzig,Bike Lock,1,34.95,Store
+A10203,2026-03-07,Berlin,Helmet,1,59.9,Store
+A10204,2026-03-08,Hamburg,Helmet,1,59.9,Store
+A10205,2026-03-08,Berlin,Bike Lock,1,34.95,Store
+A10206,2026-03-08,Leipzig,E-Bike,2,4798.0,Store
+A10207,2026-03-08,Hamburg,E-Bike,1,2399.0,Online
+A10208,2026-03-08,Berlin,City Bike,3,1947.0,Store
+A10209,2026-03-08,Köln,Helmet,1,59.9,Online
+A10210,2026-03-09,Berlin,E-Bike,1,2399.0,Store
+A10211,2026-03-09,München,Helmet,2,119.8,Online
+A10212,2026-03-09,Köln,Helmet,1,53.91,Store
+A10213,2026-03-09,Leipzig,Helmet,3,179.7,Online
+A10214,2026-03-09,Hamburg,Repair,1,85.0,Online
+A10215,2026-03-10,Berlin,Repair,1,85.0,Store
+A10216,2026-03-10,München,City Bike,1,649.0,Store
+A10217,2026-03-10,Berlin,City Bike,1,649.0,Online
+A10218,2026-03-10,München,Repair,1,85.0,Store
+A10219,2026-03-10,Köln,Kids Bike,1,279.5,Online
+A10220,2026-03-10,Leipzig,Helmet,2,119.8,Online
+A10221,2026-03-11,Berlin,Repair,1,76.5,Store
+A10222,2026-03-12,München,Helmet,1,59.9,Store
+A10223,2026-03-12,München,E-Bike,1,2399.0,Store
+A10224,2026-03-12,Köln,Repair,1,85.0,Online
+A10225,2026-03-12,Leipzig,Bike Lock,1,31.46,Online
+A10226,2026-03-13,Köln,Helmet,2,119.8,Online
+A10227,2026-03-13,Köln,City Bike,1,649.0,Online
+A10228,2026-03-14,Hamburg,Repair,1,85.0,Online
+A10229,2026-03-14,Berlin,Bike Lock,1,34.95,Online
+A10230,2026-03-14,Berlin,City Bike,1,584.1,Store
+A10231,2026-03-14,München,Kids Bike,1,251.55,Store
+A10232,2026-03-15,Hamburg,City Bike,2,1168.2,Store
+A10233,2026-03-15,München,City Bike,1,584.1,Store
+A10234,2026-03-16,Berlin,Helmet,1,59.9,Store
+A10235,2026-03-16,Köln,E-Bike,1,2159.1,Store
+A10236,2026-03-16,Leipzig,City Bike,1,649.0,Store
+A10237,2026-03-16,Berlin,Bike Lock,1,34.95,Store
+A10238,2026-03-16,München,Repair,1,76.5,Store
+A10239,2026-03-17,Berlin,Helmet,1,59.9,Online
+A10240,2026-03-17,Berlin,City Bike,1,649.0,Online
+A10241,2026-03-17,Köln,Repair,1,85.0,Online
+A10242,2026-03-17,Hamburg,Bike Lock,1,34.95,Online
+A10243,2026-03-17,München,Helmet,1,59.9,Online
+A10244,2026-03-18,Berlin,City Bike,3,1947.0,Store
+A10245,2026-03-18,Leipzig,E-Bike,1,2399.0,Online
+A10246,2026-03-18,Berlin,City Bike,1,584.1,Store
+A10247,2026-03-19,Leipzig,Helmet,2,119.8,Store
+A10248,2026-03-19,Leipzig,Helmet,1,53.91,Online
+A10249,2026-03-19,Köln,Bike Lock,2,69.9,Online
+A10250,2026-03-19,Berlin,Helmet,3,161.73,Store
+A10251,2026-03-20,Leipzig,City Bike,1,649.0,Store
+A10252,2026-03-20,Berlin,E-Bike,1,2399.0,Online
+A10253,2026-03-20,Köln,Bike Lock,1,34.95,Online
+A10254,2026-03-21,Leipzig,Bike Lock,1,34.95,Store
+A10255,2026-03-21,Hamburg,Repair,2,170.0,Online
+A10256,2026-03-21,München,Helmet,1,59.9,Store
+A10257,2026-03-21,Berlin,Kids Bike,1,279.5,Store
+A10258,2026-03-22,Berlin,Kids Bike,1,279.5,Online
+A10259,2026-03-22,Leipzig,Kids Bike,3,754.65,Store
+A10260,2026-03-23,Berlin,Repair,1,85.0,Online
+A10261,2026-03-23,Berlin,Bike Lock,3,94.37,Online
+A10262,2026-03-24,München,Bike Lock,1,34.95,Online
+A10263,2026-03-24,München,E-Bike,2,4798.0,Online
+A10264,2026-03-25,Berlin,Repair,1,85.0,Store
+A10265,2026-03-25,Hamburg,Helmet,1,59.9,Online
+A10266,2026-03-25,Berlin,Kids Bike,1,279.5,Store
+A10267,2026-03-25,Berlin,Helmet,1,59.9,Store
+A10268,2026-03-25,Berlin,Bike Lock,1,34.95,Store
+A10269,2026-03-25,Hamburg,City Bike,2,1298.0,Store
+A10270,2026-03-26,Berlin,Kids Bike,1,279.5,Store
+A10271,2026-03-26,Berlin,Bike Lock,1,34.95,Online
+A10272,2026-03-26,München,E-Bike,1,2399.0,Store
+A10273,2026-03-27,Leipzig,E-Bike,1,2399.0,Store
+A10274,2026-03-27,München,Helmet,2,107.82,Online
+A10275,2026-03-27,Berlin,City Bike,1,584.1,Store
+A10276,2026-03-27,Berlin,Helmet,1,53.91,Online
+A10277,2026-03-27,Köln,Repair,3,229.5,Online
+A10278,2026-03-28,München,Kids Bike,1,279.5,Store
+A10279,2026-03-28,München,Repair,1,85.0,Online
+A10280,2026-03-28,München,E-Bike,1,2159.1,Online
+A10281,2026-03-29,Leipzig,Helmet,1,53.91,Store
+A10282,2026-03-29,Köln,E-Bike,2,4318.2,Store
+A10283,2026-03-29,München,Repair,1,85.0,Online
+A10284,2026-03-29,Leipzig,E-Bike,1,2399.0,Online
+A10285,2026-03-29,Berlin,City Bike,1,584.1,Online
+A10286,2026-03-29,Hamburg,Repair,1,85.0,Online
+A10287,2026-03-31,Leipzig,Helmet,1,59.9,Store
+A10288,2026-03-31,Berlin,Kids Bike,1,279.5,Online
+A10289,2026-03-31,Leipzig,Bike Lock,1,31.46,Online
+A10290,2026-04-01,Hamburg,E-Bike,2,4798.0,Online
+A10291,2026-04-01,Köln,Helmet,1,53.91,Online
+A10292,2026-04-02,Hamburg,Helmet,1,53.91,Online
+A10293,2026-04-02,Köln,Bike Lock,1,31.46,Store
+A10294,2026-04-02,Berlin,Helmet,1,59.9,Store
+A10295,2026-04-03,Berlin,Repair,1,85.0,Store
+A10296,2026-04-03,Hamburg,Helmet,2,119.8,Online
+A10297,2026-04-03,Hamburg,Repair,1,85.0,Online
+A10298,2026-04-03,Berlin,Bike Lock,1,34.95,Store
+A10299,2026-04-05,Hamburg,Repair,1,85.0,Online
+A10300,2026-04-05,München,Bike Lock,3,104.85,Online
+A10301,2026-04-06,Köln,Bike Lock,2,62.91,Store
+A10302,2026-04-06,Berlin,E-Bike,1,2159.1,Online
+A10303,2026-04-07,Leipzig,Bike Lock,1,34.95,Online
+A10304,2026-04-07,Berlin,Helmet,1,53.91,Online
+A10305,2026-04-07,Berlin,City Bike,1,649.0,Online
+A10306,2026-04-07,Berlin,Helmet,1,53.91,Online
+A10307,2026-04-07,Berlin,E-Bike,1,2159.1,Online
+A10308,2026-04-08,Leipzig,Bike Lock,3,94.37,Online
+A10309,2026-04-08,Hamburg,Helmet,1,59.9,Online
+A10310,2026-04-08,Köln,City Bike,2,1168.2,Store
+A10311,2026-04-08,Köln,Helmet,3,179.7,Online
+A10312,2026-04-09,Leipzig,Repair,1,85.0,Store
+A10313,2026-04-09,Köln,Repair,1,85.0,Store
+A10314,2026-04-09,Leipzig,Bike Lock,2,62.91,Online
+A10315,2026-04-10,Berlin,Helmet,1,59.9,Store
+A10316,2026-04-10,München,E-Bike,1,2399.0,Store
+A10317,2026-04-10,München,City Bike,1,584.1,Store
+A10318,2026-04-10,Hamburg,Helmet,3,179.7,Online
+A10319,2026-04-11,Leipzig,Bike Lock,1,34.95,Online
+A10320,2026-04-11,Berlin,Bike Lock,1,34.95,Online
+A10321,2026-04-11,Berlin,Helmet,1,59.9,Store
+A10322,2026-04-11,Berlin,Bike Lock,1,34.95,Store
+A10323,2026-04-11,Hamburg,Bike Lock,1,34.95,Store
+A10324,2026-04-11,Köln,Helmet,1,59.9,Online
+A10325,2026-04-12,Berlin,City Bike,1,649.0,Online
+A10326,2026-04-13,Berlin,E-Bike,1,2159.1,Online
+A10327,2026-04-13,Hamburg,Repair,1,85.0,Store
+A10328,2026-04-13,Hamburg,Helmet,3,179.7,Online
+A10329,2026-04-13,Köln,Kids Bike,1,279.5,Store
+A10330,2026-04-13,Köln,Bike Lock,2,69.9,Store
+A10331,2026-04-13,Berlin,Bike Lock,1,34.95,Store
+A10332,2026-04-14,Leipzig,E-Bike,1,2399.0,Store
+A10333,2026-04-14,Leipzig,Bike Lock,1,34.95,Store
+A10334,2026-04-15,Hamburg,Helmet,1,59.9,Store
+A10335,2026-04-15,Berlin,Repair,1,76.5,Online
+A10336,2026-04-16,Leipzig,Helmet,1,59.9,Store
+A10337,2026-04-16,Berlin,Helmet,2,119.8,Online
+A10338,2026-04-16,Leipzig,Helmet,1,53.91,Store
+A10339,2026-04-17,Berlin,Repair,1,85.0,Store
+A10340,2026-04-17,Hamburg,City Bike,1,649.0,Online
+A10341,2026-04-17,München,Helmet,1,53.91,Online
+A10342,2026-04-18,Berlin,City Bike,2,1298.0,Store
+A10343,2026-04-19,Köln,City Bike,1,584.1,Online
+A10344,2026-04-19,Leipzig,Helmet,2,119.8,Online
+A10345,2026-04-19,München,City Bike,1,649.0,Online
+A10346,2026-04-20,Berlin,City Bike,1,649.0,Online
+A10347,2026-04-21,Berlin,City Bike,2,1298.0,Store
+A10348,2026-04-21,Köln,Helmet,3,161.73,Store
+A10349,2026-04-21,Berlin,Helmet,1,59.9,Online
+A10350,2026-04-22,Leipzig,Bike Lock,1,34.95,Online
+A10351,2026-04-23,Köln,Helmet,1,59.9,Online
+A10352,2026-04-23,Hamburg,Repair,1,76.5,Store
+A10353,2026-04-23,Leipzig,E-Bike,1,2399.0,Store
+A10354,2026-04-23,Leipzig,E-Bike,1,2399.0,Online
+A10355,2026-04-23,Berlin,Helmet,2,119.8,Online
+A10356,2026-04-24,München,Helmet,1,59.9,Store
+A10357,2026-04-24,Berlin,E-Bike,1,2399.0,Online
+A10358,2026-04-24,Leipzig,Helmet,3,179.7,Online
+A10359,2026-04-24,Köln,Repair,1,85.0,Store
+A10360,2026-04-24,Hamburg,City Bike,1,649.0,Store
+A10361,2026-04-25,Köln,Helmet,2,107.82,Online
+A10362,2026-04-25,Köln,Bike Lock,1,34.95,Online
+A10363,2026-04-26,Hamburg,Bike Lock,1,34.95,Online
+A10364,2026-04-26,Köln,Helmet,1,59.9,Store
+A10365,2026-04-26,Berlin,Helmet,1,59.9,Store
+A10366,2026-04-26,München,E-Bike,1,2399.0,Online
+A10367,2026-04-27,Hamburg,Repair,2,170.0,Online
+A10368,2026-04-27,Berlin,Helmet,1,59.9,Online
+A10369,2026-04-27,Köln,Kids Bike,3,838.5,Store
+A10370,2026-04-27,Berlin,Repair,1,76.5,Store
+A10371,2026-04-27,Leipzig,Bike Lock,2,69.9,Online
+A10372,2026-04-28,München,Bike Lock,3,104.85,Store
+A10373,2026-04-28,München,E-Bike,2,4798.0,Online
+A10374,2026-04-28,Hamburg,Helmet,1,59.9,Online
+A10375,2026-04-28,Leipzig,Helmet,1,53.91,Online
+A10376,2026-04-29,Köln,Helmet,2,119.8,Online
+A10377,2026-04-29,Berlin,Helmet,1,59.9,Store
+A10378,2026-04-29,Berlin,City Bike,1,649.0,Online
+A10379,2026-04-29,Berlin,Bike Lock,1,31.46,Online
+A10380,2026-04-30,Berlin,Helmet,1,59.9,Store
+A10381,2026-04-30,Köln,City Bike,1,584.1,Store
+A10382,2026-04-30,München,Bike Lock,1,34.95,Online
+A10383,2026-05-01,Hamburg,Bike Lock,1,31.46,Online
+A10384,2026-05-02,Leipzig,Helmet,2,107.82,Store
+A10385,2026-05-02,Berlin,Helmet,1,59.9,Online
+A10386,2026-05-02,Berlin,Helmet,1,59.9,Store
+A10387,2026-05-03,Köln,Helmet,1,59.9,Store
+A10388,2026-05-03,Berlin,Repair,3,255.0,Online
+A10389,2026-05-03,Köln,Bike Lock,2,69.9,Online
+A10390,2026-05-04,Leipzig,Kids Bike,2,503.1,Online
+A10391,2026-05-04,München,Helmet,1,59.9,Online
+A10392,2026-05-04,München,Helmet,1,59.9,Store
+A10393,2026-05-05,München,Helmet,1,59.9,Online
+A10394,2026-05-05,Berlin,Kids Bike,1,279.5,Store
+A10395,2026-05-05,Köln,Bike Lock,1,31.46,Store
+A10396,2026-05-05,München,City Bike,1,649.0,Online
+A10397,2026-05-05,Hamburg,City Bike,1,649.0,Online
+A10398,2026-05-05,München,Helmet,1,59.9,Online
+A10399,2026-05-06,Köln,Bike Lock,1,31.46,Online
+A10400,2026-05-06,München,Helmet,1,53.91,Store
+A10401,2026-05-07,Leipzig,City Bike,1,584.1,Online
+A10402,2026-05-07,Hamburg,Bike Lock,1,31.46,Store
+A10403,2026-05-07,München,Helmet,2,107.82,Online
+A10404,2026-05-07,Berlin,Bike Lock,2,62.91,Store
+A10405,2026-05-09,Leipzig,Bike Lock,2,69.9,Store
+A10406,2026-05-09,Berlin,City Bike,3,1947.0,Store
+A10407,2026-05-09,Köln,Repair,3,255.0,Store
+A10408,2026-05-10,München,Repair,1,76.5,Online
+A10409,2026-05-10,Berlin,City Bike,1,649.0,Store
+A10410,2026-05-10,Berlin,Repair,1,85.0,Online
+A10411,2026-05-11,Leipzig,Repair,1,85.0,Online
+A10412,2026-05-11,Berlin,Helmet,1,59.9,Store
+A10413,2026-05-11,Berlin,City Bike,1,649.0,Online
+A10414,2026-05-11,Berlin,Repair,1,76.5,Store
+A10415,2026-05-11,Köln,Bike Lock,3,104.85,Store
+A10416,2026-05-12,Hamburg,Bike Lock,1,34.95,Online
+A10417,2026-05-12,Hamburg,Kids Bike,1,279.5,Store
+A10418,2026-05-12,Köln,City Bike,1,649.0,Online
+A10419,2026-05-12,Hamburg,Bike Lock,1,34.95,Online
+A10420,2026-05-12,Hamburg,Repair,1,76.5,Store
+A10421,2026-05-12,München,Repair,1,76.5,Store
+A10422,2026-05-13,Köln,Bike Lock,1,31.46,Store
+A10423,2026-05-13,Hamburg,Repair,1,85.0,Store
+A10424,2026-05-13,Berlin,Bike Lock,1,31.46,Online
+A10425,2026-05-14,Köln,Bike Lock,2,69.9,Store
+A10426,2026-05-14,Hamburg,City Bike,2,1298.0,Store
+A10427,2026-05-14,Hamburg,Repair,1,85.0,Online
+A10428,2026-05-14,Hamburg,Bike Lock,1,34.95,Store
+A10429,2026-05-15,Hamburg,Bike Lock,1,34.95,Online
+A10430,2026-05-16,Hamburg,Bike Lock,1,34.95,Store
+A10431,2026-05-16,Hamburg,Kids Bike,1,279.5,Online
+A10432,2026-05-16,München,Repair,2,170.0,Store
+A10433,2026-05-17,Berlin,Repair,1,85.0,Store
+A10434,2026-05-17,München,Repair,1,76.5,Store
+A10435,2026-05-17,Hamburg,Kids Bike,1,279.5,Store
+A10436,2026-05-17,Hamburg,Bike Lock,2,69.9,Online
+A10437,2026-05-17,München,City Bike,1,584.1,Online
+A10438,2026-05-18,Leipzig,Repair,1,85.0,Online
+A10439,2026-05-18,Köln,Helmet,1,59.9,Online
+A10440,2026-05-18,Leipzig,Helmet,1,53.91,Store
+A10441,2026-05-18,Berlin,Helmet,1,59.9,Store
+A10442,2026-05-19,Hamburg,Kids Bike,2,559.0,Online
+A10443,2026-05-19,Berlin,City Bike,1,649.0,Store
+A10444,2026-05-19,Berlin,City Bike,1,649.0,Online
+A10445,2026-05-19,Berlin,Helmet,1,59.9,Online
+A10446,2026-05-20,München,Helmet,3,179.7,Online
+A10447,2026-05-20,Köln,E-Bike,1,2159.1,Store
+A10448,2026-05-20,Hamburg,Helmet,2,107.82,Store
+A10449,2026-05-21,Berlin,Bike Lock,1,34.95,Online
+A10450,2026-05-21,Leipzig,E-Bike,1,2399.0,Store
+A10451,2026-05-21,München,Helmet,1,53.91,Store
+A10452,2026-05-21,Hamburg,Helmet,1,59.9,Online
+A10453,2026-05-22,Leipzig,Repair,3,255.0,Online
+A10454,2026-05-22,Hamburg,Bike Lock,1,31.46,Online
+A10455,2026-05-22,Leipzig,Bike Lock,1,34.95,Online
+A10456,2026-05-22,Hamburg,Helmet,1,59.9,Store
+A10457,2026-05-23,Hamburg,Bike Lock,1,34.95,Online
+A10458,2026-05-23,München,Repair,3,255.0,Online
+A10459,2026-05-23,Köln,Bike Lock,3,94.37,Online
+A10460,2026-05-23,Hamburg,Bike Lock,2,69.9,Store
+A10461,2026-05-24,Hamburg,Kids Bike,1,279.5,Online
+A10462,2026-05-24,München,Bike Lock,3,104.85,Online
+A10463,2026-05-24,Berlin,Bike Lock,1,34.95,Store
+A10464,2026-05-24,Hamburg,City Bike,1,584.1,Store
+A10465,2026-05-24,Köln,Bike Lock,3,104.85,Store
+A10466,2026-05-24,München,Helmet,2,119.8,Store
+A10467,2026-05-25,München,E-Bike,1,2399.0,Online
+A10468,2026-05-25,München,Helmet,2,119.8,Online
+A10469,2026-05-26,München,City Bike,1,584.1,Online
+A10470,2026-05-26,München,City Bike,1,649.0,Store
+A10471,2026-05-27,Hamburg,Bike Lock,2,69.9,Online
+A10472,2026-05-27,Berlin,Helmet,2,107.82,Store
+A10473,2026-05-27,Hamburg,Helmet,1,59.9,Store
+A10474,2026-05-28,Berlin,Bike Lock,1,34.95,Online
+A10475,2026-05-28,München,Repair,2,170.0,Online
+A10476,2026-05-28,Berlin,Helmet,1,59.9,Store
+A10477,2026-05-29,Berlin,E-Bike,1,2399.0,Online
+A10478,2026-05-29,Köln,City Bike,1,649.0,Store
+A10479,2026-05-29,Berlin,Repair,1,85.0,Store
+A10480,2026-05-29,Leipzig,Kids Bike,1,279.5,Online
+A10481,2026-05-29,Hamburg,Helmet,3,161.73,Store
+A10482,2026-05-29,Berlin,Bike Lock,1,34.95,Online
+A10483,2026-05-29,Berlin,City Bike,1,649.0,Online
+A10484,2026-05-29,Leipzig,City Bike,1,584.1,Online
+A10485,2026-05-30,Hamburg,Repair,1,85.0,Store
+A10486,2026-05-31,Hamburg,Repair,2,170.0,Online
+A10487,2026-05-31,Leipzig,Helmet,1,59.9,Online
+A10488,2026-05-31,Berlin,Repair,1,85.0,Online
+A10489,2026-06-02,München,City Bike,1,649.0,Online
+A10490,2026-06-02,Köln,Repair,1,85.0,Online
+A10491,2026-06-03,Berlin,Helmet,1,59.9,Online
+A10492,2026-06-04,München,City Bike,2,1298.0,Store
+A10493,2026-06-04,Berlin,E-Bike,1,2399.0,Online
+A10494,2026-06-04,Leipzig,Helmet,2,119.8,Online
+A10495,2026-06-04,Berlin,Bike Lock,1,34.95,Online
+A10496,2026-06-04,Hamburg,E-Bike,1,2399.0,Store
+A10497,2026-06-04,München,Bike Lock,1,34.95,Online
+A10498,2026-06-05,Berlin,Helmet,1,59.9,Online
+A10499,2026-06-05,Köln,City Bike,1,649.0,Online
+A10500,2026-06-05,Hamburg,City Bike,3,1947.0,Store
+A10501,2026-06-06,Hamburg,E-Bike,1,2399.0,Store
+A10502,2026-06-06,München,Helmet,3,179.7,Online
+A10503,2026-06-06,Hamburg,Bike Lock,3,94.37,Store
+A10504,2026-06-06,Berlin,Bike Lock,1,31.46,Store
+A10505,2026-06-06,Hamburg,City Bike,2,1298.0,Store
+A10506,2026-06-06,Köln,Bike Lock,1,31.46,Store
+A10507,2026-06-06,Köln,Bike Lock,2,69.9,Online
+A10508,2026-06-06,Hamburg,Helmet,1,59.9,Store
+A10509,2026-06-07,München,Bike Lock,1,31.46,Store
+A10510,2026-06-07,Köln,City Bike,1,649.0,Online
+A10511,2026-06-07,Hamburg,Bike Lock,1,34.95,Online
+A10512,2026-06-07,Köln,E-Bike,3,6477.3,Store
+A10513,2026-06-07,Leipzig,Helmet,1,59.9,Store
+A10514,2026-06-07,Hamburg,Repair,3,255.0,Store
+A10515,2026-06-08,Hamburg,Bike Lock,2,69.9,Store
+A10516,2026-06-08,München,Bike Lock,1,34.95,Online
+A10517,2026-06-08,München,Helmet,1,59.9,Online
+A10518,2026-06-08,Hamburg,E-Bike,3,6477.3,Store
+A10519,2026-06-08,Köln,Bike Lock,1,34.95,Store
+A10520,2026-06-08,München,E-Bike,1,2399.0,Online
+A10521,2026-06-08,Hamburg,Helmet,1,59.9,Store
+A10522,2026-06-08,Berlin,Helmet,3,179.7,Online
+A10523,2026-06-09,München,City Bike,1,649.0,Store
+A10524,2026-06-09,Berlin,E-Bike,1,2399.0,Store
+A10525,2026-06-09,Berlin,Helmet,3,179.7,Online
+A10526,2026-06-10,Hamburg,E-Bike,1,2159.1,Online
+A10527,2026-06-10,Köln,Helmet,1,59.9,Online
+A10528,2026-06-10,Hamburg,Helmet,1,53.91,Online
+A10529,2026-06-10,München,Helmet,1,59.9,Online
+A10530,2026-06-10,Köln,Helmet,1,59.9,Store
+A10531,2026-06-10,Berlin,City Bike,1,649.0,Store
+A10532,2026-06-11,München,Repair,1,85.0,Online
+A10533,2026-06-11,Leipzig,City Bike,2,1298.0,Online
+A10534,2026-06-12,Hamburg,Bike Lock,1,31.46,Store
+A10535,2026-06-13,Berlin,Helmet,3,161.73,Online
+A10536,2026-06-13,Hamburg,Bike Lock,2,69.9,Store
+A10537,2026-06-13,Berlin,Helmet,2,107.82,Online
+A10538,2026-06-13,Berlin,Helmet,1,59.9,Store
+A10539,2026-06-13,Leipzig,E-Bike,2,4318.2,Online
+A10540,2026-06-13,Berlin,City Bike,1,584.1,Store
+A10541,2026-06-13,München,Bike Lock,1,34.95,Store
+A10542,2026-06-13,München,E-Bike,1,2399.0,Online
+A10543,2026-06-14,Köln,City Bike,1,649.0,Online
+A10544,2026-06-14,Leipzig,Repair,1,85.0,Store
+A10545,2026-06-14,München,Bike Lock,2,69.9,Store
+A10546,2026-06-14,Köln,Helmet,1,59.9,Online
+A10547,2026-06-15,Köln,E-Bike,2,4798.0,Online
+A10548,2026-06-15,Köln,E-Bike,2,4318.2,Store
+A10549,2026-06-15,Hamburg,Bike Lock,1,34.95,Online
+A10550,2026-06-15,Berlin,Bike Lock,1,34.95,Online
+A10551,2026-06-15,München,Bike Lock,1,31.46,Store
+A10552,2026-06-15,München,E-Bike,2,4318.2,Store
+A10553,2026-06-16,Berlin,City Bike,1,649.0,Store
+A10554,2026-06-16,München,Repair,1,76.5,Online
+A10555,2026-06-17,Berlin,Bike Lock,1,34.95,Online
+A10556,2026-06-17,München,City Bike,1,649.0,Online
+A10557,2026-06-17,Köln,Bike Lock,1,34.95,Store
+A10558,2026-06-18,Köln,City Bike,1,584.1,Online
+A10559,2026-06-18,Leipzig,Bike Lock,2,69.9,Store
+A10560,2026-06-18,München,City Bike,1,649.0,Store
+A10561,2026-06-18,Köln,Bike Lock,1,34.95,Online
+A10562,2026-06-18,Leipzig,Bike Lock,3,104.85,Store
+A10563,2026-06-19,Köln,Helmet,1,53.91,Online
+A10564,2026-06-19,Hamburg,Helmet,1,59.9,Online
+A10565,2026-06-20,Hamburg,Helmet,1,53.91,Store
+A10566,2026-06-20,Hamburg,Helmet,1,59.9,Online
+A10567,2026-06-20,München,Helmet,2,119.8,Online
+A10568,2026-06-20,München,Bike Lock,1,34.95,Store
+A10569,2026-06-21,Berlin,Bike Lock,1,34.95,Store
+A10570,2026-06-21,München,Bike Lock,3,94.37,Store
+A10571,2026-06-21,Berlin,Repair,1,76.5,Online
+A10572,2026-06-21,München,Bike Lock,2,62.91,Store
+A10573,2026-06-21,Hamburg,Repair,2,170.0,Online
+A10574,2026-06-22,München,Bike Lock,1,34.95,Store
+A10575,2026-06-22,Köln,Helmet,1,59.9,Online
+A10576,2026-06-22,Köln,City Bike,2,1298.0,Online
+A10577,2026-06-23,Hamburg,Bike Lock,2,69.9,Online
+A10578,2026-06-23,München,Bike Lock,1,34.95,Online
+A10579,2026-06-24,München,Helmet,1,59.9,Store
+A10580,2026-06-24,Hamburg,Helmet,2,119.8,Online
+A10581,2026-06-25,München,City Bike,1,584.1,Online
+A10582,2026-06-25,Hamburg,City Bike,1,649.0,Store
+A10583,2026-06-26,Berlin,Bike Lock,1,31.46,Store
+A10584,2026-06-27,Berlin,E-Bike,3,7197.0,Online
+A10585,2026-06-27,München,Helmet,2,119.8,Online
+A10586,2026-06-27,Berlin,Bike Lock,1,34.95,Online
+A10587,2026-06-27,Berlin,Bike Lock,1,31.46,Store
+A10588,2026-06-27,Berlin,Helmet,1,53.91,Online
+A10589,2026-06-27,Berlin,Bike Lock,1,34.95,Online
+A10590,2026-06-27,Berlin,Helmet,1,59.9,Online
+A10591,2026-06-27,München,City Bike,1,649.0,Online
+A10592,2026-06-28,Berlin,Helmet,1,59.9,Online
+A10593,2026-06-28,München,Helmet,1,59.9,Store
+A10594,2026-06-28,München,Repair,2,170.0,Store
+A10595,2026-06-29,München,Bike Lock,1,34.95,Online
+A10596,2026-06-29,Berlin,City Bike,1,649.0,Store
+A10597,2026-06-29,Berlin,Bike Lock,1,34.95,Store
+A10598,2026-06-29,Berlin,Repair,1,85.0,Online
+A10599,2026-06-29,Berlin,Repair,2,153.0,Online
+A10600,2026-06-30,Berlin,Bike Lock,2,69.9,Online
+A10601,2026-07-01,München,E-Bike,1,2399.0,Online
+A10602,2026-07-01,Berlin,Repair,1,85.0,Store
+A10603,2026-07-02,Berlin,Bike Lock,1,34.95,Store
+A10604,2026-07-02,München,Bike Lock,1,34.95,Store
+A10605,2026-07-02,Leipzig,Helmet,1,53.91,Store
+A10606,2026-07-02,Berlin,Repair,1,85.0,Store
+A10607,2026-07-02,München,Bike Lock,1,31.46,Online
+A10608,2026-07-02,Berlin,Helmet,1,59.9,Online
+A10609,2026-07-03,Hamburg,Repair,1,85.0,Online
+A10610,2026-07-03,München,Bike Lock,1,31.46,Online
+A10611,2026-07-03,Berlin,Helmet,1,59.9,Store
+A10612,2026-07-04,München,City Bike,1,649.0,Store
+A10613,2026-07-04,Köln,Repair,3,229.5,Store
+A10614,2026-07-04,Berlin,Repair,1,85.0,Store
+A10615,2026-07-04,Berlin,E-Bike,2,4318.2,Store
+A10616,2026-07-04,Hamburg,Bike Lock,1,34.95,Online
+A10617,2026-07-05,Köln,City Bike,2,1298.0,Online
+A10618,2026-07-05,Hamburg,City Bike,1,649.0,Online
+A10619,2026-07-06,Köln,City Bike,1,584.1,Online
+A10620,2026-07-06,Berlin,City Bike,1,649.0,Online
+A10621,2026-07-06,Köln,City Bike,3,1752.3,Online
+A10622,2026-07-06,Hamburg,Helmet,2,107.82,Online
+A10623,2026-07-06,Berlin,Kids Bike,1,279.5,Online
+A10624,2026-07-07,Hamburg,Helmet,1,59.9,Online
+A10625,2026-07-07,Köln,Bike Lock,1,31.46,Store
+A10626,2026-07-08,Leipzig,Helmet,1,59.9,Online
+A10627,2026-07-08,Köln,Bike Lock,1,34.95,Store
+A10628,2026-07-08,Berlin,Helmet,1,53.91,Store
+A10629,2026-07-08,Hamburg,E-Bike,1,2399.0,Online
+A10630,2026-07-08,Leipzig,Helmet,1,59.9,Store
+A10631,2026-07-09,Hamburg,Bike Lock,1,34.95,Store
+A10632,2026-07-09,Köln,Bike Lock,3,104.85,Store
+A10633,2026-07-09,München,E-Bike,1,2159.1,Store
+A10634,2026-07-09,Hamburg,E-Bike,3,7197.0,Store
+A10635,2026-07-10,Leipzig,Helmet,3,179.7,Store
+A10636,2026-07-10,Berlin,City Bike,1,649.0,Online
+A10637,2026-07-10,Köln,Repair,2,170.0,Online
+A10638,2026-07-11,Köln,Helmet,2,119.8,Store
+A10639,2026-07-11,Köln,Helmet,1,53.91,Online
+A10640,2026-07-11,Hamburg,City Bike,1,649.0,Online
+A10641,2026-07-11,Köln,Helmet,2,107.82,Online
+A10642,2026-07-11,Berlin,E-Bike,2,4798.0,Online
+A10643,2026-07-11,Berlin,Helmet,1,59.9,Store
+A10644,2026-07-11,Berlin,Repair,1,85.0,Online
+A10645,2026-07-11,Hamburg,Bike Lock,1,34.95,Online
+A10646,2026-07-11,Hamburg,Bike Lock,1,34.95,Online
+A10647,2026-07-12,Berlin,E-Bike,1,2159.1,Online
+A10648,2026-07-12,Hamburg,Repair,3,255.0,Store
+A10649,2026-07-12,Köln,Helmet,3,179.7,Online
+A10650,2026-07-12,München,City Bike,1,649.0,Store
+A10651,2026-07-12,Hamburg,E-Bike,1,2159.1,Online
+A10652,2026-07-12,München,Helmet,1,59.9,Store
+A10653,2026-07-13,Köln,E-Bike,3,6477.3,Online
+A10654,2026-07-13,Köln,Helmet,2,107.82,Online
+A10655,2026-07-13,Berlin,Bike Lock,1,34.95,Online
+A10656,2026-07-14,München,Helmet,1,59.9,Store
+A10657,2026-07-14,Hamburg,Helmet,2,119.8,Online
+A10658,2026-07-14,München,Helmet,1,59.9,Store
+A10659,2026-07-15,Hamburg,Kids Bike,1,279.5,Store
+A10660,2026-07-15,München,Kids Bike,1,279.5,Store
+A10661,2026-07-15,Hamburg,Repair,1,85.0,Store
+A10662,2026-07-15,Leipzig,City Bike,1,584.1,Online
+A10663,2026-07-16,München,Helmet,1,59.9,Store
+A10664,2026-07-16,München,Helmet,2,119.8,Store
+A10665,2026-07-16,Köln,City Bike,2,1298.0,Online
+A10666,2026-07-16,München,E-Bike,1,2399.0,Store
+A10667,2026-07-17,Hamburg,City Bike,1,649.0,Store
+A10668,2026-07-17,Hamburg,Repair,1,76.5,Store
+A10669,2026-07-17,München,Helmet,1,59.9,Store
+A10670,2026-07-17,Berlin,Bike Lock,1,31.46,Store
+A10671,2026-07-17,Hamburg,E-Bike,1,2399.0,Store
+A10672,2026-07-17,Hamburg,E-Bike,1,2399.0,Store
+A10673,2026-07-18,München,Helmet,1,59.9,Store
+A10674,2026-07-18,München,Helmet,1,59.9,Online
+A10675,2026-07-18,München,E-Bike,2,4798.0,Online
+A10676,2026-07-18,Berlin,City Bike,1,649.0,Store
+A10677,2026-07-19,Hamburg,E-Bike,1,2399.0,Store
+A10678,2026-07-19,Berlin,Helmet,1,59.9,Online
+A10679,2026-07-19,München,Helmet,1,53.91,Online
+A10680,2026-07-19,Berlin,Kids Bike,1,279.5,Online
+A10681,2026-07-19,Leipzig,Helmet,1,59.9,Store
+A10682,2026-07-19,Berlin,City Bike,1,649.0,Online
+A10683,2026-07-20,Hamburg,Kids Bike,1,279.5,Online
+A10684,2026-07-20,Hamburg,Repair,1,85.0,Store
+A10685,2026-07-20,München,Helmet,1,59.9,Store
+A10686,2026-07-20,Berlin,City Bike,1,584.1,Online
+A10687,2026-07-20,München,Repair,1,85.0,Store
+A10688,2026-07-21,Berlin,E-Bike,1,2399.0,Online
+A10689,2026-07-21,Hamburg,Helmet,1,59.9,Store
+A10690,2026-07-21,München,Repair,1,85.0,Online
+A10691,2026-07-21,Berlin,City Bike,1,649.0,Online
+A10692,2026-07-21,München,Helmet,1,59.9,Store
+A10693,2026-07-21,München,Helmet,1,59.9,Online
+A10694,2026-07-21,Leipzig,Helmet,2,119.8,Online
+A10695,2026-07-21,München,Repair,1,85.0,Store
+A10696,2026-07-22,Berlin,Bike Lock,1,34.95,Store
+A10697,2026-07-22,München,Helmet,1,59.9,Online
+A10698,2026-07-22,München,Repair,1,85.0,Online
+A10699,2026-07-22,Berlin,E-Bike,3,7197.0,Online
+A10700,2026-07-23,Köln,Helmet,1,53.91,Store
+A10701,2026-07-23,München,Helmet,2,107.82,Store
+A10702,2026-07-24,Hamburg,Bike Lock,1,31.46,Online
+A10703,2026-07-24,Leipzig,Helmet,1,59.9,Store
+A10704,2026-07-24,Berlin,City Bike,1,649.0,Online
+A10705,2026-07-24,München,Bike Lock,1,34.95,Online
+A10706,2026-07-24,Leipzig,Repair,3,255.0,Online
+A10707,2026-07-25,Berlin,Helmet,2,107.82,Online
+A10708,2026-07-25,München,Bike Lock,2,69.9,Store
+A10709,2026-07-25,Leipzig,E-Bike,1,2159.1,Store
+A10710,2026-07-25,Berlin,Helmet,2,119.8,Store
+A10711,2026-07-25,München,Bike Lock,1,34.95,Store
+A10712,2026-07-25,Hamburg,City Bike,1,584.1,Store
+A10713,2026-07-25,Hamburg,City Bike,1,649.0,Store
+A10714,2026-07-26,München,City Bike,1,649.0,Online
+A10715,2026-07-26,München,E-Bike,1,2159.1,Store
+A10716,2026-07-26,Köln,Bike Lock,1,31.46,Online
+A10717,2026-07-26,Köln,E-Bike,1,2399.0,Online
+A10718,2026-07-26,München,Bike Lock,3,104.85,Online
+A10719,2026-07-26,München,E-Bike,1,2399.0,Online
+A10720,2026-07-27,Berlin,Bike Lock,2,69.9,Store
+A10721,2026-07-27,München,Helmet,2,119.8,Online
+A10722,2026-07-27,Leipzig,Bike Lock,2,69.9,Store
+A10723,2026-07-27,Köln,Kids Bike,1,279.5,Online
+A10724,2026-07-28,Hamburg,Helmet,2,119.8,Store
+A10725,2026-07-28,Berlin,Bike Lock,1,34.95,Store
+A10726,2026-07-28,München,Repair,1,85.0,Online
+A10727,2026-07-28,München,City Bike,1,649.0,Store
+A10728,2026-07-28,Berlin,City Bike,1,649.0,Online
+A10729,2026-07-28,Berlin,E-Bike,1,2399.0,Store
+A10730,2026-07-29,Köln,City Bike,2,1168.2,Store
+A10731,2026-07-29,München,City Bike,1,649.0,Online
+A10732,2026-07-29,Leipzig,Bike Lock,1,34.95,Online
+A10733,2026-07-30,München,Bike Lock,1,34.95,Online
+A10734,2026-07-30,Köln,Bike Lock,2,62.91,Online
+A10735,2026-07-30,München,E-Bike,1,2159.1,Online
+A10736,2026-07-30,Berlin,City Bike,1,649.0,Store
+A10737,2026-07-30,Berlin,City Bike,2,1298.0,Store
+A10738,2026-07-31,Hamburg,E-Bike,1,2399.0,Online
+A10739,2026-07-31,Berlin,E-Bike,1,2399.0,Online
+A10740,2026-07-31,Berlin,Kids Bike,1,279.5,Online
+A10741,2026-07-31,Köln,E-Bike,1,2399.0,Store
+A10742,2026-08-01,Köln,City Bike,1,649.0,Store
+A10743,2026-08-01,Leipzig,Bike Lock,1,31.46,Online
+A10744,2026-08-01,Hamburg,Repair,1,85.0,Store
+A10745,2026-08-01,Hamburg,Bike Lock,1,31.46,Store
+A10746,2026-08-01,Berlin,Helmet,1,59.9,Store
+A10747,2026-08-01,Köln,Repair,3,229.5,Online
+A10748,2026-08-02,Berlin,Bike Lock,1,34.95,Online
+A10749,2026-08-02,Berlin,E-Bike,1,2399.0,Store
+A10750,2026-08-02,München,E-Bike,3,7197.0,Store
+A10751,2026-08-02,Hamburg,Bike Lock,1,31.46,Store
+A10752,2026-08-02,Köln,Bike Lock,1,34.95,Store
+A10753,2026-08-03,München,Helmet,1,59.9,Online
+A10754,2026-08-03,München,Bike Lock,1,31.46,Store
+A10755,2026-08-03,München,Helmet,1,59.9,Store
+A10756,2026-08-04,Berlin,Bike Lock,1,34.95,Online
+A10757,2026-08-04,Leipzig,Helmet,1,53.91,Store
+A10758,2026-08-04,Hamburg,Repair,3,229.5,Store
+A10759,2026-08-04,Berlin,Kids Bike,3,838.5,Online
+A10760,2026-08-04,Hamburg,Kids Bike,2,503.1,Online
+A10761,2026-08-04,München,Repair,1,76.5,Online
+A10762,2026-08-05,Berlin,Helmet,1,59.9,Online
+A10763,2026-08-05,Berlin,Bike Lock,1,34.95,Online
+A10764,2026-08-05,Berlin,Repair,1,76.5,Store
+A10765,2026-08-05,Berlin,E-Bike,1,2159.1,Store
+A10766,2026-08-06,Hamburg,E-Bike,2,4798.0,Store
+A10767,2026-08-07,Köln,Helmet,1,59.9,Online
+A10768,2026-08-07,Berlin,City Bike,2,1168.2,Store
+A10769,2026-08-07,München,E-Bike,2,4318.2,Store
+A10770,2026-08-08,Berlin,Bike Lock,2,69.9,Online
+A10771,2026-08-08,Hamburg,E-Bike,3,7197.0,Store
+A10772,2026-08-08,München,Bike Lock,1,31.46,Online
+A10773,2026-08-09,Berlin,Repair,1,85.0,Store
+A10774,2026-08-09,Berlin,City Bike,1,649.0,Online
+A10775,2026-08-09,Berlin,E-Bike,1,2399.0,Store
+A10776,2026-08-10,Köln,Bike Lock,3,104.85,Store
+A10777,2026-08-10,München,City Bike,1,584.1,Online
+A10778,2026-08-11,München,Repair,2,170.0,Store
+A10779,2026-08-11,München,Helmet,1,53.91,Store
+A10780,2026-08-11,Köln,Helmet,2,107.82,Store
+A10781,2026-08-11,München,City Bike,2,1168.2,Online
+A10782,2026-08-11,Berlin,Bike Lock,2,62.91,Online
+A10783,2026-08-12,München,City Bike,1,649.0,Store
+A10784,2026-08-12,Hamburg,Repair,3,229.5,Store
+A10785,2026-08-12,Köln,Helmet,1,59.9,Online
+A10786,2026-08-12,Leipzig,Repair,1,85.0,Online
+A10787,2026-08-13,Hamburg,E-Bike,1,2399.0,Online
+A10788,2026-08-14,Berlin,Helmet,1,59.9,Online
+A10789,2026-08-14,Hamburg,Helmet,3,179.7,Store
+A10790,2026-08-15,Hamburg,City Bike,1,584.1,Online
+A10791,2026-08-15,Berlin,Bike Lock,2,69.9,Store
+A10792,2026-08-16,Leipzig,E-Bike,1,2399.0,Online
+A10793,2026-08-17,München,Bike Lock,1,31.46,Store
+A10794,2026-08-17,Hamburg,Helmet,2,119.8,Online
+A10795,2026-08-18,Berlin,Repair,2,153.0,Store
+A10796,2026-08-18,Leipzig,Helmet,1,53.91,Online
+A10797,2026-08-18,Köln,Bike Lock,1,34.95,Store
+A10798,2026-08-18,Berlin,City Bike,1,584.1,Store
+A10799,2026-08-18,Leipzig,Helmet,1,53.91,Store
+A10800,2026-08-18,Berlin,E-Bike,1,2159.1,Store
+A10801,2026-08-18,Berlin,Helmet,1,53.91,Online
+A10802,2026-08-19,Köln,Kids Bike,1,279.5,Online
+A10803,2026-08-19,München,Helmet,2,119.8,Online
+A10804,2026-08-19,Hamburg,Repair,3,255.0,Store
+A10805,2026-08-19,Köln,Kids Bike,1,279.5,Online
+A10806,2026-08-20,Leipzig,Repair,2,153.0,Online
+A10807,2026-08-20,Hamburg,Repair,1,85.0,Online
+A10808,2026-08-20,Köln,Repair,2,170.0,Online
+A10809,2026-08-20,Berlin,City Bike,1,649.0,Store
+A10810,2026-08-20,Köln,Bike Lock,1,34.95,Store
+A10811,2026-08-21,Berlin,Helmet,1,59.9,Store
+A10812,2026-08-21,Leipzig,Helmet,1,59.9,Store
+A10813,2026-08-22,Hamburg,City Bike,1,649.0,Online
+A10814,2026-08-22,München,Helmet,2,119.8,Store
+A10815,2026-08-23,Köln,E-Bike,1,2399.0,Online
+A10816,2026-08-24,München,City Bike,1,649.0,Store
+A10817,2026-08-24,München,Repair,1,85.0,Store
+A10818,2026-08-24,Hamburg,City Bike,1,584.1,Store
+A10819,2026-08-25,Hamburg,Bike Lock,1,34.95,Online
+A10820,2026-08-25,München,Repair,1,76.5,Online
+A10821,2026-08-25,München,Repair,1,85.0,Store
+A10822,2026-08-26,München,City Bike,1,649.0,Store
+A10823,2026-08-26,Köln,City Bike,2,1168.2,Store
+A10824,2026-08-27,Berlin,Bike Lock,2,62.91,Store
+A10825,2026-08-27,Leipzig,Repair,1,76.5,Online
+A10826,2026-08-27,München,Helmet,1,59.9,Online
+A10827,2026-08-28,Köln,Helmet,1,53.91,Online
+A10828,2026-08-28,Köln,Bike Lock,1,31.46,Online
+A10829,2026-08-28,Leipzig,Kids Bike,1,279.5,Online
+A10830,2026-08-28,München,Helmet,1,59.9,Store
+A10831,2026-08-28,Berlin,City Bike,1,649.0,Store
+A10832,2026-08-28,Hamburg,E-Bike,1,2399.0,Online
+A10833,2026-08-29,Hamburg,E-Bike,1,2159.1,Online
+A10834,2026-08-29,Berlin,City Bike,1,584.1,Online
+A10835,2026-08-29,Berlin,Helmet,2,119.8,Store
+A10836,2026-08-29,Hamburg,Bike Lock,2,69.9,Online
+A10837,2026-08-29,München,Helmet,3,179.7,Online
+A10838,2026-08-29,Hamburg,Repair,2,170.0,Store
+A10839,2026-08-30,Berlin,Helmet,1,53.91,Online
+A10840,2026-08-30,Hamburg,City Bike,2,1168.2,Online
+A10841,2026-08-31,München,Bike Lock,1,34.95,Store
+A10842,2026-08-31,München,Kids Bike,1,251.55,Store
+A10843,2026-08-31,Leipzig,E-Bike,1,2159.1,Online
+A10844,2026-09-01,München,Repair,3,255.0,Store
+A10845,2026-09-01,Leipzig,Bike Lock,1,34.95,Store
+A10846,2026-09-01,München,Helmet,1,53.91,Store
+A10847,2026-09-01,Hamburg,City Bike,1,649.0,Online
+A10848,2026-09-01,Hamburg,E-Bike,2,4318.2,Online
+A10849,2026-09-02,Berlin,E-Bike,1,2159.1,Store
+A10850,2026-09-02,Köln,Bike Lock,1,31.46,Store
+A10851,2026-09-02,München,Repair,2,170.0,Online
+A10852,2026-09-02,Berlin,Kids Bike,1,279.5,Online
+A10853,2026-09-03,Hamburg,Kids Bike,1,279.5,Online
+A10854,2026-09-03,Berlin,Bike Lock,1,34.95,Online
+A10855,2026-09-03,Berlin,Repair,2,153.0,Store
+A10856,2026-09-04,München,Helmet,1,59.9,Store
+A10857,2026-09-04,München,Helmet,2,119.8,Online
+A10858,2026-09-04,Köln,Helmet,1,59.9,Store
+A10859,2026-09-04,Berlin,E-Bike,1,2399.0,Online
+A10860,2026-09-04,Hamburg,Kids Bike,1,279.5,Store
+A10861,2026-09-04,Berlin,Bike Lock,3,94.37,Online
+A10862,2026-09-04,Berlin,Repair,2,170.0,Store
+A10863,2026-09-05,Hamburg,Helmet,1,53.91,Online
+A10864,2026-09-05,Berlin,E-Bike,1,2399.0,Store
+A10865,2026-09-05,Leipzig,City Bike,1,649.0,Online
+A10866,2026-09-05,Hamburg,E-Bike,1,2399.0,Online
+A10867,2026-09-05,München,Kids Bike,1,251.55,Store
+A10868,2026-09-05,Berlin,Kids Bike,3,838.5,Store
+A10869,2026-09-05,Berlin,E-Bike,3,6477.3,Store
+A10870,2026-09-06,Hamburg,City Bike,2,1298.0,Online
+A10871,2026-09-06,München,Repair,1,85.0,Online
+A10872,2026-09-06,Hamburg,Bike Lock,1,34.95,Online
+A10873,2026-09-07,Hamburg,Kids Bike,1,251.55,Store
+A10874,2026-09-07,Hamburg,Kids Bike,1,279.5,Online
+A10875,2026-09-07,München,E-Bike,1,2399.0,Store
+A10876,2026-09-07,München,E-Bike,1,2399.0,Online
+A10877,2026-09-07,Berlin,Helmet,1,59.9,Online
+A10878,2026-09-08,Hamburg,Helmet,1,59.9,Store
+A10879,2026-09-08,Berlin,Bike Lock,1,31.46,Store
+A10880,2026-09-09,Leipzig,Helmet,1,59.9,Online
+A10881,2026-09-09,München,Repair,3,255.0,Online
+A10882,2026-09-10,Berlin,Repair,1,85.0,Store
+A10883,2026-09-10,Hamburg,City Bike,3,1947.0,Store
+A10884,2026-09-10,Leipzig,E-Bike,1,2399.0,Online
+A10885,2026-09-10,Köln,Repair,1,85.0,Online
+A10886,2026-09-11,Berlin,City Bike,1,649.0,Online
+A10887,2026-09-11,Hamburg,E-Bike,1,2399.0,Online
+A10888,2026-09-11,Hamburg,Helmet,3,179.7,Store
+A10889,2026-09-12,Berlin,Repair,3,229.5,Store
+A10890,2026-09-12,Berlin,Bike Lock,1,34.95,Store
+A10891,2026-09-12,Köln,City Bike,1,584.1,Store
+A10892,2026-09-12,Berlin,Kids Bike,2,559.0,Store
+A10893,2026-09-13,Hamburg,Repair,3,229.5,Online
+A10894,2026-09-13,Berlin,Bike Lock,2,69.9,Online
+A10895,2026-09-13,Hamburg,E-Bike,1,2159.1,Store
+A10896,2026-09-13,München,City Bike,1,649.0,Online
+A10897,2026-09-13,München,Helmet,1,59.9,Store
+A10898,2026-09-13,Berlin,Repair,1,85.0,Store
+A10899,2026-09-13,München,Helmet,1,59.9,Store
+A10900,2026-09-14,Leipzig,Helmet,1,59.9,Store
+A10901,2026-09-14,Berlin,Repair,1,85.0,Online
+A10902,2026-09-14,Köln,Repair,1,85.0,Online
+A10903,2026-09-15,Berlin,E-Bike,1,2159.1,Store
+A10904,2026-09-15,Berlin,City Bike,1,649.0,Online
+A10905,2026-09-15,Berlin,Kids Bike,3,838.5,Online
+A10906,2026-09-16,Berlin,Bike Lock,1,34.95,Store
+A10907,2026-09-16,München,E-Bike,1,2399.0,Online
+A10908,2026-09-16,Leipzig,Bike Lock,1,34.95,Online
+A10909,2026-09-16,Hamburg,Bike Lock,1,34.95,Online
+A10910,2026-09-16,Köln,Repair,2,170.0,Online
+A10911,2026-09-18,Hamburg,City Bike,1,649.0,Store
+A10912,2026-09-18,Köln,Repair,1,85.0,Store
+A10913,2026-09-18,Leipzig,Helmet,1,59.9,Online
+A10914,2026-09-19,Berlin,Helmet,1,59.9,Store
+A10915,2026-09-19,Hamburg,Helmet,1,59.9,Store
+A10916,2026-09-20,Berlin,Bike Lock,2,69.9,Online
+A10917,2026-09-20,Berlin,City Bike,2,1298.0,Online
+A10918,2026-09-20,München,City Bike,1,649.0,Store
+A10919,2026-09-20,Berlin,E-Bike,1,2399.0,Online
+A10920,2026-09-20,Berlin,City Bike,1,649.0,Online
+A10921,2026-09-21,Berlin,Helmet,1,59.9,Online
+A10922,2026-09-21,Hamburg,Repair,1,85.0,Store
+A10923,2026-09-21,Hamburg,Helmet,2,119.8,Store
+A10924,2026-09-21,Köln,E-Bike,2,4318.2,Store
+A10925,2026-09-21,Hamburg,Bike Lock,1,34.95,Store
+A10926,2026-09-21,Hamburg,E-Bike,1,2399.0,Online
+A10927,2026-09-22,Berlin,Helmet,2,119.8,Store
+A10928,2026-09-22,München,Repair,2,153.0,Store
+A10929,2026-09-22,München,Bike Lock,1,34.95,Online
+A10930,2026-09-22,Köln,E-Bike,1,2399.0,Store
+A10931,2026-09-22,Berlin,Helmet,1,59.9,Online
+A10932,2026-09-22,Berlin,E-Bike,2,4318.2,Online
+A10933,2026-09-23,Hamburg,Repair,2,170.0,Store
+A10934,2026-09-23,Berlin,Repair,2,170.0,Store
+A10935,2026-09-23,Berlin,Bike Lock,1,34.95,Online
+A10936,2026-09-23,Berlin,E-Bike,2,4798.0,Online
+A10937,2026-09-23,Hamburg,Helmet,2,119.8,Store
+A10938,2026-09-23,Berlin,Bike Lock,1,31.46,Store
+A10939,2026-09-24,Hamburg,Bike Lock,1,34.95,Store
+A10940,2026-09-24,Köln,Bike Lock,1,34.95,Online
+A10941,2026-09-24,Hamburg,City Bike,1,649.0,Store
+A10942,2026-09-24,Hamburg,Helmet,3,179.7,Store
+A10943,2026-09-24,München,E-Bike,2,4318.2,Store
+A10944,2026-09-25,Hamburg,Bike Lock,2,69.9,Store
+A10945,2026-09-25,Hamburg,Repair,2,170.0,Store
+A10946,2026-09-26,Hamburg,Bike Lock,1,34.95,Store
+A10947,2026-09-26,Hamburg,City Bike,1,649.0,Store
+A10948,2026-09-27,Hamburg,Repair,1,76.5,Store
+A10949,2026-09-27,Hamburg,E-Bike,3,6477.3,Store
+A10950,2026-09-27,Berlin,E-Bike,1,2399.0,Store
+A10951,2026-09-27,Berlin,Helmet,1,59.9,Store
+A10952,2026-09-28,Berlin,E-Bike,1,2399.0,Store
+A10953,2026-09-28,Berlin,Kids Bike,1,279.5,Online
+A10954,2026-09-29,Berlin,Bike Lock,1,34.95,Store
+A10955,2026-09-29,Hamburg,Bike Lock,2,69.9,Online
+A10956,2026-09-29,München,Repair,2,170.0,Online
+A10957,2026-09-30,Berlin,Bike Lock,2,69.9,Online
+A10958,2026-09-30,Berlin,E-Bike,1,2399.0,Online
+A10959,2026-09-30,München,City Bike,1,649.0,Online
+A10960,2026-09-30,Köln,Helmet,1,59.9,Online
+A10961,2026-09-30,Berlin,E-Bike,1,2399.0,Store
+A10962,2026-10-01,Hamburg,Bike Lock,1,34.95,Store
+A10963,2026-10-01,München,Repair,1,76.5,Online
+A10964,2026-10-01,Berlin,City Bike,1,649.0,Online
+A10965,2026-10-02,Berlin,Helmet,1,59.9,Store
+A10966,2026-10-02,Hamburg,Bike Lock,1,34.95,Store
+A10967,2026-10-02,Berlin,Helmet,1,59.9,Online
+A10968,2026-10-02,München,Helmet,1,53.91,Online
+A10969,2026-10-03,Hamburg,Repair,1,85.0,Online
+A10970,2026-10-03,München,Repair,1,85.0,Store
+A10971,2026-10-03,Köln,Repair,1,85.0,Store
+A10972,2026-10-03,München,Helmet,3,179.7,Online
+A10973,2026-10-04,München,Repair,1,85.0,Store
+A10974,2026-10-04,Berlin,Repair,1,76.5,Online
+A10975,2026-10-04,Leipzig,Repair,1,85.0,Online
+A10976,2026-10-04,München,Helmet,2,119.8,Online
+A10977,2026-10-05,Berlin,Repair,1,76.5,Store
+A10978,2026-10-05,Leipzig,Bike Lock,1,31.46,Online
+A10979,2026-10-05,Berlin,Helmet,2,119.8,Online
+A10980,2026-10-05,Hamburg,Bike Lock,1,34.95,Store
+A10981,2026-10-05,Köln,E-Bike,1,2159.1,Online
+A10982,2026-10-05,München,Helmet,2,119.8,Store
+A10983,2026-10-05,Leipzig,Bike Lock,1,34.95,Online
+A10984,2026-10-06,Hamburg,Helmet,2,107.82,Store
+A10985,2026-10-06,Hamburg,Repair,1,76.5,Online
+A10986,2026-10-06,Leipzig,City Bike,3,1947.0,Store
+A10987,2026-10-06,Berlin,Repair,1,76.5,Online
+A10988,2026-10-06,Hamburg,City Bike,1,649.0,Store
+A10989,2026-10-06,Köln,Helmet,1,53.91,Store
+A10990,2026-10-07,Berlin,Helmet,3,179.7,Store
+A10991,2026-10-07,Berlin,E-Bike,2,4798.0,Online
+A10992,2026-10-07,München,Repair,2,170.0,Online
+A10993,2026-10-08,München,Repair,1,85.0,Online
+A10994,2026-10-08,München,E-Bike,1,2399.0,Online
+A10995,2026-10-08,Berlin,City Bike,1,649.0,Store
+A10996,2026-10-08,München,Helmet,1,59.9,Online
+A10997,2026-10-09,München,Repair,2,170.0,Store
+A10998,2026-10-09,Köln,Kids Bike,1,251.55,Online
+A10999,2026-10-09,Berlin,Bike Lock,1,34.95,Online
+A11000,2026-10-09,Hamburg,Repair,1,76.5,Store
+A11001,2026-10-09,Berlin,Helmet,1,59.9,Online
+A11002,2026-10-09,Köln,City Bike,1,649.0,Store
+A11003,2026-10-10,Berlin,Helmet,1,59.9,Online
+A11004,2026-10-11,München,Bike Lock,1,31.46,Store
+A11005,2026-10-11,Berlin,City Bike,1,649.0,Online
+A11006,2026-10-11,München,Repair,1,85.0,Online
+A11007,2026-10-11,Hamburg,City Bike,1,649.0,Store
+A11008,2026-10-12,Berlin,Helmet,1,59.9,Online
+A11009,2026-10-12,München,E-Bike,3,6477.3,Online
+A11010,2026-10-12,Köln,Kids Bike,2,559.0,Online
+A11011,2026-10-12,München,Kids Bike,1,251.55,Online
+A11012,2026-10-13,Hamburg,Bike Lock,1,31.46,Store
+A11013,2026-10-13,Berlin,Bike Lock,2,69.9,Store
+A11014,2026-10-14,Berlin,E-Bike,2,4798.0,Online
+A11015,2026-10-14,Leipzig,Bike Lock,1,34.95,Store
+A11016,2026-10-14,Berlin,Bike Lock,1,34.95,Online
+A11017,2026-10-15,Köln,Helmet,1,59.9,Store
+A11018,2026-10-15,Berlin,E-Bike,2,4798.0,Online
+A11019,2026-10-16,Hamburg,Helmet,1,59.9,Store
+A11020,2026-10-16,Leipzig,E-Bike,2,4318.2,Store
+A11021,2026-10-16,München,City Bike,1,584.1,Store
+A11022,2026-10-16,Berlin,Kids Bike,1,279.5,Store
+A11023,2026-10-16,Hamburg,Helmet,1,59.9,Store
+A11024,2026-10-16,Berlin,E-Bike,1,2159.1,Store
+A11025,2026-10-16,Berlin,Bike Lock,1,34.95,Store
+A11026,2026-10-17,Berlin,Helmet,1,53.91,Store
+A11027,2026-10-17,Berlin,E-Bike,3,7197.0,Store
+A11028,2026-10-18,Leipzig,Kids Bike,1,279.5,Online
+A11029,2026-10-18,Leipzig,Helmet,1,59.9,Store
+A11030,2026-10-19,München,City Bike,1,649.0,Store
+A11031,2026-10-19,München,City Bike,1,649.0,Store
+A11032,2026-10-19,Hamburg,City Bike,2,1168.2,Store
+A11033,2026-10-20,Köln,City Bike,1,649.0,Store
+A11034,2026-10-20,Berlin,Helmet,1,59.9,Online
+A11035,2026-10-21,Hamburg,Bike Lock,2,69.9,Online
+A11036,2026-10-21,Köln,Repair,2,170.0,Store
+A11037,2026-10-21,Berlin,City Bike,2,1298.0,Store
+A11038,2026-10-21,Berlin,Bike Lock,1,31.46,Store
+A11039,2026-10-22,Berlin,Helmet,2,119.8,Online
+A11040,2026-10-22,Berlin,Bike Lock,1,34.95,Online
+A11041,2026-10-22,Berlin,Helmet,2,119.8,Store
+A11042,2026-10-23,Köln,Helmet,1,53.91,Online
+A11043,2026-10-23,Hamburg,City Bike,1,649.0,Store
+A11044,2026-10-24,Leipzig,E-Bike,1,2399.0,Store
+A11045,2026-10-24,Leipzig,E-Bike,1,2399.0,Online
+A11046,2026-10-25,Hamburg,E-Bike,1,2399.0,Online
+A11047,2026-10-26,Hamburg,Kids Bike,1,279.5,Store
+A11048,2026-10-26,Berlin,Repair,1,85.0,Store
+A11049,2026-10-27,Köln,E-Bike,1,2399.0,Store
+A11050,2026-10-27,München,City Bike,1,584.1,Online
+A11051,2026-10-27,Berlin,Repair,3,255.0,Online
+A11052,2026-10-27,München,Helmet,3,179.7,Online
+A11053,2026-10-27,Berlin,City Bike,1,649.0,Online
+A11054,2026-10-27,Berlin,Helmet,1,53.91,Online
+A11055,2026-10-27,Berlin,Bike Lock,1,31.46,Online
+A11056,2026-10-28,Hamburg,Helmet,1,59.9,Store
+A11057,2026-10-29,Leipzig,City Bike,1,584.1,Online
+A11058,2026-10-29,Hamburg,Repair,3,255.0,Store
+A11059,2026-10-29,Köln,Bike Lock,1,34.95,Online
+A11060,2026-10-30,Köln,E-Bike,1,2399.0,Store
+A11061,2026-10-30,Berlin,Helmet,1,59.9,Online
+A11062,2026-10-30,Hamburg,City Bike,3,1947.0,Store
+A11063,2026-10-30,Berlin,Bike Lock,2,69.9,Store
+A11064,2026-10-30,München,Helmet,2,119.8,Online
+A11065,2026-10-31,Hamburg,City Bike,1,649.0,Store
+A11066,2026-10-31,Köln,City Bike,1,649.0,Online
+A11067,2026-10-31,Köln,City Bike,1,584.1,Online
+A11068,2026-10-31,Berlin,Bike Lock,1,34.95,Online
+A11069,2026-10-31,Köln,Repair,2,170.0,Store
+A11070,2026-10-31,Berlin,Helmet,2,119.8,Online
+A11071,2026-11-01,München,City Bike,1,584.1,Online
+A11072,2026-11-01,Hamburg,Repair,1,76.5,Store
+A11073,2026-11-01,Leipzig,Helmet,1,59.9,Store
+A11074,2026-11-01,Leipzig,Bike Lock,1,34.95,Online
+A11075,2026-11-01,Berlin,Bike Lock,1,31.46,Online
+A11076,2026-11-01,Hamburg,Helmet,1,59.9,Store
+A11077,2026-11-01,Hamburg,Bike Lock,1,34.95,Online
+A11078,2026-11-02,Berlin,City Bike,2,1168.2,Online
+A11079,2026-11-02,Berlin,Helmet,2,119.8,Store
+A11080,2026-11-02,München,Helmet,3,161.73,Online
+A11081,2026-11-02,Hamburg,Kids Bike,3,838.5,Online
+A11082,2026-11-02,Köln,City Bike,1,584.1,Store
+A11083,2026-11-02,Berlin,Repair,2,170.0,Online
+A11084,2026-11-03,Berlin,City Bike,1,584.1,Store
+A11085,2026-11-03,Hamburg,Helmet,1,59.9,Store
+A11086,2026-11-03,Köln,Helmet,2,119.8,Online
+A11087,2026-11-03,Leipzig,Helmet,1,59.9,Store
+A11088,2026-11-03,Hamburg,Helmet,1,53.91,Online
+A11089,2026-11-04,Leipzig,Helmet,3,179.7,Store
+A11090,2026-11-04,München,Helmet,1,53.91,Online
+A11091,2026-11-05,München,Bike Lock,1,34.95,Online
+A11092,2026-11-05,Berlin,Helmet,1,53.91,Online
+A11093,2026-11-05,Berlin,Helmet,1,59.9,Online
+A11094,2026-11-05,Leipzig,Helmet,1,59.9,Store
+A11095,2026-11-05,Leipzig,City Bike,1,649.0,Online
+A11096,2026-11-06,Köln,Helmet,2,119.8,Online
+A11097,2026-11-06,Hamburg,Bike Lock,1,31.46,Store
+A11098,2026-11-07,Hamburg,Bike Lock,1,34.95,Online
+A11099,2026-11-07,Berlin,Bike Lock,1,34.95,Store
+A11100,2026-11-07,Hamburg,Repair,2,153.0,Store
+A11101,2026-11-07,München,City Bike,1,649.0,Online
+A11102,2026-11-07,Hamburg,Helmet,1,59.9,Online
+A11103,2026-11-08,Hamburg,Bike Lock,1,34.95,Store
+A11104,2026-11-09,München,E-Bike,1,2159.1,Store
+A11105,2026-11-09,München,Repair,2,170.0,Online
+A11106,2026-11-09,Berlin,Bike Lock,1,34.95,Online
+A11107,2026-11-10,Berlin,City Bike,1,584.1,Store
+A11108,2026-11-10,Berlin,City Bike,1,584.1,Store
+A11109,2026-11-10,Hamburg,City Bike,1,649.0,Store
+A11110,2026-11-10,Köln,City Bike,1,584.1,Store
+A11111,2026-11-10,Berlin,Bike Lock,1,34.95,Store
+A11112,2026-11-10,Hamburg,Repair,1,85.0,Online
+A11113,2026-11-11,Berlin,City Bike,1,649.0,Online
+A11114,2026-11-11,Berlin,Repair,1,85.0,Online
+A11115,2026-11-11,Hamburg,Helmet,1,59.9,Online
+A11116,2026-11-11,Berlin,E-Bike,1,2159.1,Online
+A11117,2026-11-11,Leipzig,Repair,1,76.5,Store
+A11118,2026-11-12,Köln,City Bike,1,649.0,Store
+A11119,2026-11-12,Hamburg,City Bike,1,649.0,Store
+A11120,2026-11-12,München,Bike Lock,1,34.95,Store
+A11121,2026-11-12,München,E-Bike,1,2399.0,Online
+A11122,2026-11-13,München,E-Bike,1,2399.0,Store
+A11123,2026-11-13,Berlin,Bike Lock,2,69.9,Store
+A11124,2026-11-13,Berlin,Repair,2,153.0,Store
+A11125,2026-11-13,Hamburg,Repair,3,255.0,Online
+A11126,2026-11-13,München,E-Bike,1,2159.1,Online
+A11127,2026-11-13,Berlin,Repair,1,85.0,Online
+A11128,2026-11-13,Berlin,Bike Lock,2,69.9,Store
+A11129,2026-11-14,Berlin,E-Bike,1,2399.0,Store
+A11130,2026-11-14,Berlin,Helmet,1,59.9,Online
+A11131,2026-11-14,Leipzig,E-Bike,1,2399.0,Online
+A11132,2026-11-14,Berlin,Repair,1,85.0,Online
+A11133,2026-11-14,Köln,Helmet,1,53.91,Online
+A11134,2026-11-14,Berlin,Bike Lock,1,34.95,Store
+A11135,2026-11-15,Berlin,Helmet,3,161.73,Store
+A11136,2026-11-15,Berlin,Kids Bike,2,503.1,Store
+A11137,2026-11-15,Hamburg,Helmet,2,119.8,Online
+A11138,2026-11-15,Berlin,City Bike,1,584.1,Store
+A11139,2026-11-15,Köln,Repair,1,76.5,Store
+A11140,2026-11-16,Berlin,Kids Bike,1,251.55,Store
+A11141,2026-11-16,Hamburg,Helmet,3,179.7,Online
+A11142,2026-11-16,Berlin,Helmet,3,179.7,Online
+A11143,2026-11-17,München,Kids Bike,1,279.5,Store
+A11144,2026-11-17,Hamburg,Bike Lock,1,34.95,Online
+A11145,2026-11-17,Berlin,Helmet,1,59.9,Store
+A11146,2026-11-17,Leipzig,Bike Lock,1,34.95,Online
+A11147,2026-11-18,München,E-Bike,1,2399.0,Store
+A11148,2026-11-19,Hamburg,Repair,1,76.5,Store
+A11149,2026-11-19,München,Helmet,1,59.9,Store
+A11150,2026-11-19,Berlin,Repair,1,85.0,Store
+A11151,2026-11-19,München,Helmet,1,53.91,Store
+A11152,2026-11-19,Hamburg,Bike Lock,1,34.95,Online
+A11153,2026-11-20,Berlin,Bike Lock,3,104.85,Store
+A11154,2026-11-20,Berlin,Repair,1,85.0,Online
+A11155,2026-11-21,Köln,Bike Lock,1,31.46,Online
+A11156,2026-11-21,München,Bike Lock,3,104.85,Store
+A11157,2026-11-21,Berlin,Bike Lock,1,34.95,Online
+A11158,2026-11-21,Berlin,E-Bike,1,2399.0,Online
+A11159,2026-11-21,Köln,E-Bike,1,2159.1,Online
+A11160,2026-11-21,Berlin,City Bike,3,1947.0,Store
+A11161,2026-11-21,Hamburg,Bike Lock,1,31.46,Store
+A11162,2026-11-21,München,Bike Lock,3,104.85,Online
+A11163,2026-11-21,Hamburg,Bike Lock,1,34.95,Online
+A11164,2026-11-22,Köln,E-Bike,3,7197.0,Online
+A11165,2026-11-22,Leipzig,Kids Bike,1,279.5,Store
+A11166,2026-11-22,Berlin,Repair,3,229.5,Online
+A11167,2026-11-22,Berlin,E-Bike,1,2399.0,Store
+A11168,2026-11-22,Berlin,Repair,2,170.0,Store
+A11169,2026-11-22,Köln,Repair,3,229.5,Online
+A11170,2026-11-22,Hamburg,Repair,1,85.0,Online
+A11171,2026-11-23,München,Kids Bike,1,251.55,Store
+A11172,2026-11-23,Hamburg,Helmet,1,59.9,Online
+A11173,2026-11-23,Hamburg,Bike Lock,1,31.46,Online
+A11174,2026-11-23,Köln,E-Bike,1,2399.0,Store
+A11175,2026-11-24,Leipzig,Helmet,3,161.73,Online
+A11176,2026-11-24,Hamburg,City Bike,1,649.0,Online
+A11177,2026-11-24,Hamburg,City Bike,1,649.0,Store
+A11178,2026-11-24,Berlin,City Bike,2,1298.0,Online
+A11179,2026-11-24,München,Repair,1,85.0,Store
+A11180,2026-11-25,Köln,Helmet,1,59.9,Store
+A11181,2026-11-25,Berlin,Repair,1,85.0,Online
+A11182,2026-11-25,München,Kids Bike,1,279.5,Store
+A11183,2026-11-25,München,Bike Lock,1,31.46,Store
+A11184,2026-11-26,Hamburg,Helmet,1,59.9,Store
+A11185,2026-11-26,München,Bike Lock,1,34.95,Store
+A11186,2026-11-27,Hamburg,Helmet,2,119.8,Online
+A11187,2026-11-27,Berlin,E-Bike,3,7197.0,Store
+A11188,2026-11-27,Hamburg,Helmet,3,161.73,Store
+A11189,2026-11-27,Hamburg,City Bike,1,584.1,Online
+A11190,2026-11-28,München,Bike Lock,1,31.46,Online
+A11191,2026-11-28,München,Bike Lock,2,62.91,Store
+A11192,2026-11-28,Köln,Helmet,1,53.91,Store
+A11193,2026-11-28,Hamburg,Bike Lock,1,31.46,Store
+A11194,2026-11-28,Hamburg,Bike Lock,1,34.95,Store
+A11195,2026-11-29,Köln,Bike Lock,1,34.95,Online
+A11196,2026-11-29,Berlin,Bike Lock,1,31.46,Online
+A11197,2026-11-29,Köln,Kids Bike,1,279.5,Store
+A11198,2026-11-30,Hamburg,Bike Lock,1,34.95,Store
+A11199,2026-11-30,München,Helmet,1,59.9,Online
+A11200,2026-11-30,Hamburg,E-Bike,1,2399.0,Online

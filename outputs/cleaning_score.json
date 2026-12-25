@@ -1,0 +1,17 @@
+{
+ "sure fixes only": {
+  "right cells kept": 150342,
+  "mistakes corrected": 16924,
+  "asked, person said nothing": 74,
+  "made empty and listed": 620,
+  "not changed, but shown to the person": 35,
+  "missed: typing slip": 5
+ },
+ "person answers the questions": {
+  "right cells kept": 150342,
+  "mistakes corrected": 16998,
+  "made empty and listed": 620,
+  "not changed, but shown to the person": 35,
+  "missed: typing slip": 5
+ }
+}
