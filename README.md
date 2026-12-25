@@ -6,6 +6,8 @@ It runs on your own computer. Your data is not sent to the internet.
 
 ![Dashboard](images/dash.png)
 
+**[Watch the video (100 seconds)](video/data_quality_assistant_explained.mp4)**
+
 ## What it does
 
 - **Opens many kinds of files:** CSV, Excel, JSON, databases, PDF tables and pictures
