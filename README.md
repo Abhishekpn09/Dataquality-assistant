@@ -102,8 +102,8 @@ It asks 24 questions, in English and German. 20 have one right answer, 4 can't b
 You need Python 3.11 or newer.
 
 ```bash
-git clone https://github.com/Abhishekpn09/data-quality-assistant.git
-cd data-quality-assistant
+git clone https://github.com/Abhishekpn09/Dataquality-assistant.git
+cd Dataquality-assistant
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
