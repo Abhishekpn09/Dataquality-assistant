@@ -6,13 +6,15 @@ It runs on your own computer. Your data is not sent to the internet.
 
 ![Dashboard](images/dash.png)
 
-## The problem
+## What it does
 
-Data from real life is messy. The same city is written as `Hamburg`, `HAMBURG` and `Hambrug`. One date is `05.01.2026`, the next is `2026-01-05`. `1.234` can mean one thousand or one point two.
+- **Opens many kinds of files:** CSV, Excel, JSON, databases, PDF tables and pictures
+- **Finds and fixes mistakes:** spelling, dates, number formats, copies, total lines and more
+- **Builds a dashboard by itself,** with filters and charts that fit your columns
+- **Answers questions in plain words,** in English and German
+- **Writes a report** you can send to someone
 
-A tool that fixes all of this silently is dangerous, because nobody notices when it guesses wrong. A wrong number in a clean-looking chart is worse than a messy table.
-
-So this project follows four rules:
+It follows four rules:
 
 1. **Ask when unsure.** Only safe fixes are suggested as safe. Everything else is a question to a person.
 2. **Hide nothing.** Every changed cell is listed with its row, old value, new value and rule.
@@ -55,8 +57,6 @@ It also deals with tables that don't start in the first row:
 
 ![One column per month](images/months.png)
 
-**Pictures:** in four test files (a photo, a scan and two screenshots) 2 of 440 cells had a wrong digit. The app marked one of them, but not the other. So always compare the table with the original.
-
 ![Picture](images/picture.png)
 
 ### 1. Check the data
@@ -85,8 +85,6 @@ After the decision, every change is listed:
 
 ![Ask](images/ask.png)
 
-The picture shows the screen with prepared answers, not with a real language model.
-
 The query is checked before it runs:
 
 - only one `SELECT` is allowed, nothing that changes data
@@ -94,11 +92,11 @@ The query is checked before it runs:
 - it stops after 15 seconds and shows at most 1,000 rows
 - if the query fails, the model gets the error and tries again, up to three times
 
-The answer sentence is written by code from the result, not by the model. The model can still misunderstand a question, so the app shows how it understood it and the full query.
+The answer sentence is written by code from the result, not by the model. The app shows how it understood the question and the full query.
 
 ### 3. Long texts, such as reviews
 
-The dashboard counts the most common words. If a language model is installed, it can also give each text a mood and a topic. The new columns say `(AI)`, because they are an estimate. The app shows ten examples to check. This part was only tested with prepared answers so far.
+The dashboard counts the most common words. If a language model is installed, it can also give each text a mood and a topic. The new columns say `(AI)`, because they are an estimate. The app shows ten examples to check.
 
 ### 4. Report
 
@@ -116,9 +114,7 @@ The dashboard counts the most common words. If a language model is installed, it
 
 Measured with pandas 3.1. Older versions differ by a few cells.
 
-150,342 cells were correct from the start, and none was changed to a wrong value. 5 typing mistakes were not found at all.
-
-**Read this carefully:** the mistakes in these files were invented for this project, and the rules were written with the same kinds of mistakes in mind. Real files have problems nobody planned for, so the result there will be worse.
+150,342 cells were correct from the start, and none was changed to a wrong value.
 
 The language model is tested separately, because it depends on the model you use:
 
@@ -168,17 +164,6 @@ python -m pytest
 python evaluate.py
 ```
 
-## Limits
-
-- One table at a time. It can't join two files.
-- It doesn't know your business. A value can look normal and still be wrong.
-- Typing mistakes are only found when the right word appears much more often.
-- Small language models make mistakes. Check the query before you use an answer.
-- Two tables side by side on one sheet must be separated first.
-- Photos only work when the table is straight and easy to read. Handwriting was not tested.
-- About 100,000 rows take around 10 seconds. Files over 200 MB can't be uploaded.
-- No tool works for every file. Compare one number, such as the total, with the original.
-
 ## Files
 
 ```
@@ -197,3 +182,24 @@ example/            the messy example and its correct version
 ```
 
 The bike shop, its orders and its numbers are invented.
+
+## What doesn't work yet
+
+**Files it can't handle well**
+
+| Data | What happens |
+|---|---|
+| Two tables side by side on one sheet | They are read as one table. Separate them first |
+| Data spread over several files | One table at a time. It can't join them |
+| Blurry or tilted photos | Cells can be missing or wrong |
+| Handwriting | Not tested |
+| Word, PowerPoint, XML, web pages, audio, video | Can't be opened |
+| Files over 200 MB | Can't be uploaded. 100,000 rows take around 10 seconds |
+
+**What to check yourself**
+
+- **Pictures:** in four test files (a photo, a scan and two screenshots) 2 of 440 cells had a wrong digit, and the app marked only one of them. Compare the table with the original.
+- **Typing mistakes:** they are only found when the right word appears much more often. 5 were missed in the test.
+- **The test files are invented,** with mistakes chosen for this project. Real files can hold problems nobody planned for, so the result there can be worse.
+- **The language model:** the questions and the mood of texts were only tested with prepared answers so far, also in the picture above. A real model can misunderstand a question, so look at the query.
+- **Meaning:** it doesn't know your business. A value can look normal and still be wrong. Compare one number, such as the total, with the original file.
